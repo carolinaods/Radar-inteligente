@@ -1,6 +1,560 @@
 {
- "generated_at": "2026-12-05T22:09:14Z",
+ "generated_at": "2026-12-06T22:14:39Z",
  "items": [
+  {
+   "title": "Cónego Manuel Martins regressa ao serviço da Paróquia de São Martinho na Noite de Natal - Jornal da Madeira | Diocese do Funchal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWVVLRVVEZWpnRXJ1SEdiNFlERmg5eDJzS2ZaLUxFU3dWeEhJbW5xSm5nOEwxdkdsUWNjVWNQQ1U4ZHNRb3JQTUl0a2p2LUxzTjQyeFFWdEVWcXBKdkRFWkNDV2lDWmZ2TXhaNEp1dk9hd2w5VUlVbEZ4N1dzNFg4UUxVLXhwTjctQWI0Z1k1ck4tZjd0U1N6cVkyY3BmSWZoMXM4VEFQNnlIWEhoT1FWTkxSRmw0X1ltaGFsd1EwVG5HOVNPMlIzT2huOA?oc=5",
+   "published": "2026-12-06T19:33:48Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:13:35Z",
+   "publisher": "Jornal da Madeira | Diocese do Funchal",
+   "client_hint": "SÃO MARTINHO",
+   "per_client_source": true,
+   "clients": [
+    "SÃO MARTINHO"
+   ],
+   "clients_unconfirmed": [],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 45,
+    "level": "Média",
+    "justification": "Pontuação automática 45/100 (fonte 15, recência 15, cliente 15)."
+   },
+   "action_level": "Apenas acompanhamento",
+   "action_ai": "Acompanhar e considerar no planejamento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "6427f611d9ffaea1",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWVVLRVVEZWpnRXJ1SEdiNFlERmg5eDJzS2ZaLUxFU3dWeEhJbW5xSm5nOEwxdkdsUWNjVWNQQ1U4ZHNRb3JQTUl0a2p2LUxzTjQyeFFWdEVWcXBKdkRFWkNDV2lDWmZ2TXhaNEp1dk9hd2w5VUlVbEZ4N1dzNFg4UUxVLXhwTjctQWI0Z1k1ck4tZjd0U1N6cVkyY3BmSWZoMXM4VEFQNnlIWEhoT1FWTkxSRmw0X1ltaGFsd1EwVG5HOVNPMlIzT2huOA?oc=5",
+   "content_hash": "a7258e653038",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Falha em trem afeta circulação na Linha 1-Azul do Metrô neste domingo - Metrô CPTM",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0Z3bGRJMTlvWTBRcUtNdWYwTEhfbFFSbUxtcjZUZGVXdzJVUVBCQWQtR29qYXR4ZkNFSGEyWG1MX0NiRmFrRmFWN0ZLeldKakF4b0E2eVhZU0RoTjhnSU84ekNsSURCcHNrTkFBbTM5T3BXUU80QTJnVzh0aXAtVmt0RGRlTFIwbDBtN0ZVU0NGU2tVOGlxX3JvclR0LWdy?oc=5",
+   "published": "2026-12-06T19:03:29Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:14:11Z",
+   "publisher": "Metrô CPTM",
+   "client_hint": "METRO",
+   "per_client_source": true,
+   "clients": [],
+   "clients_unconfirmed": [
+    "METRO"
+   ],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [
+    "Risco ou limitação"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 30,
+    "level": "Informativa",
+    "justification": "Pontuação automática 30/100 (fonte 15, recência 15)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Natureza provável: Risco ou limitação. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Baixa",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "436285658a94b5c0",
+   "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0Z3bGRJMTlvWTBRcUtNdWYwTEhfbFFSbUxtcjZUZGVXdzJVUVBCQWQtR29qYXR4ZkNFSGEyWG1MX0NiRmFrRmFWN0ZLeldKakF4b0E2eVhZU0RoTjhnSU84ekNsSURCcHNrTkFBbTM5T3BXUU80QTJnVzh0aXAtVmt0RGRlTFIwbDBtN0ZVU0NGU2tVOGlxX3JvclR0LWdy?oc=5",
+   "content_hash": "06f0329d97d6",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Morador abre janela a menos de 1,5 metro do terreno vizinho durante uma reforma e descobre que o Código Civil permite exigir o fechamento da abertura - Midiamax",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQTFRBTFpqbTFDQmQ5dlloQzRXbVFCaF9UYWRtN0R1b3VxOEdmcTljZWVoQXFnUWlwMUNYWVZyak1HR0gtUWFMYzBJUkpEM0o5MU0xWmxsSjllblI1SHhYZGowYlZYN0NvUzRFZWJRVkpSZGRPTnRUYUZyall6WFAtLTNsNTFWQlM3alJKMHhyWWV0NXdEOFJwN3BUSVFPMVhMNWZsQjFGNklQYXhoaHFVQWJhV29vZUxrRnIwZ3lmdnctNWpJNmJGNEdueWw1RUlFV2lVeXRkX2RHTkJTVzk4WjBRWngwaHZXSDlJeG90RGVOVnE2QnI3Y0N1M252dlVFM2F0UUdnMWhGLUlSQ0VRN25uNWZfNVg4Zng0UQ?oc=5",
+   "published": "2026-12-06T17:05:00Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:14:11Z",
+   "publisher": "Midiamax",
+   "client_hint": "METRO",
+   "per_client_source": true,
+   "clients": [],
+   "clients_unconfirmed": [
+    "METRO"
+   ],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 30,
+    "level": "Informativa",
+    "justification": "Pontuação automática 30/100 (fonte 15, recência 15)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Baixa",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "c5b41fe123bbbe5b",
+   "canonical_url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQTFRBTFpqbTFDQmQ5dlloQzRXbVFCaF9UYWRtN0R1b3VxOEdmcTljZWVoQXFnUWlwMUNYWVZyak1HR0gtUWFMYzBJUkpEM0o5MU0xWmxsSjllblI1SHhYZGowYlZYN0NvUzRFZWJRVkpSZGRPTnRUYUZyall6WFAtLTNsNTFWQlM3alJKMHhyWWV0NXdEOFJwN3BUSVFPMVhMNWZsQjFGNklQYXhoaHFVQWJhV29vZUxrRnIwZ3lmdnctNWpJNmJGNEdueWw1RUlFV2lVeXRkX2RHTkJTVzk4WjBRWngwaHZXSDlJeG90RGVOVnE2QnI3Y0N1M252dlVFM2F0UUdnMWhGLUlSQ0VRN25uNWZfNVg4Zng0UQ?oc=5",
+   "content_hash": "7b446a841db2",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "André Lacerda assume a presidência da Tereos Brasil - Diário da Região",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUU1oNG9EU3FYZG5oV29WVnpMaWUzUzEtcDlOSFVxTXI0YUZUWl90UDFQRTNDV1JhSHVheUYwN3NkNWwwRUhHWGJLdHdrMWVidHR3UGc1Z1hNZnBHRUdtQmRTMHdpRzJNTXAyenZIc1IwZ3BUSGh2SG4yN2txQ2lWMGcxbHRWcUZxekNNRkx4SEFuUWZ6OEROOTdNZDFtOXdwNXJ3?oc=5",
+   "published": "2026-12-06T15:27:13Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:13:48Z",
+   "publisher": "Diário da Região",
+   "client_hint": "TEREOS",
+   "per_client_source": true,
+   "clients": [
+    "TEREOS"
+   ],
+   "clients_unconfirmed": [],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 45,
+    "level": "Média",
+    "justification": "Pontuação automática 45/100 (fonte 15, recência 15, cliente 15)."
+   },
+   "action_level": "Apenas acompanhamento",
+   "action_ai": "Acompanhar e considerar no planejamento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "29d4a50753debcf3",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUU1oNG9EU3FYZG5oV29WVnpMaWUzUzEtcDlOSFVxTXI0YUZUWl90UDFQRTNDV1JhSHVheUYwN3NkNWwwRUhHWGJLdHdrMWVidHR3UGc1Z1hNZnBHRUdtQmRTMHdpRzJNTXAyenZIc1IwZ3BUSGh2SG4yN2txQ2lWMGcxbHRWcUZxekNNRkx4SEFuUWZ6OEROOTdNZDFtOXdwNXJ3?oc=5",
+   "content_hash": "5dea97bd1051",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Itaguaí adota novo modelo de NFS-e a partir de segunda-feira (7) com regras da reforma tributária - Jornal Atual",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLXZrVUR3MUlsa0Viem9QWkc0NEU5MmdWWmZoRWpGOG92QWh1Q0JsMTJrRXZtX0FqeUJDWjdjX1RFTXBIdVdpOGxVU1VVdVR1bUdudm5qNDBzbUdPM3BMTk9zUWJUSWlQTGxQMlVRemhwblBTazAwUGVyd21BU0RXRGNFVDU2b29TQzBGZXRyaUF6Z1F3RmcxLUs5S1RsM1BU?oc=5",
+   "published": "2026-12-06T13:51:45Z",
+   "published_confirmed": true,
+   "source_id": "gnews-sap-reforma",
+   "source_name": "Google Notícias — SAP e Reforma Tributária",
+   "source_authority": "journalistic",
+   "source_category": "reforma_tributaria",
+   "collected_at": "2026-12-06T22:13:15Z",
+   "publisher": "Jornal Atual",
+   "clients": [],
+   "clients_unconfirmed": [],
+   "categories": [
+    "reforma_tributaria"
+   ],
+   "tags": [
+    "reforma tributária"
+   ],
+   "sap_modules": [
+    "Localização Brasil"
+   ],
+   "nature": [
+    "Prazo ou cronograma"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 40,
+    "level": "Média",
+    "justification": "Pontuação automática 40/100 (fonte 15, recência 15, tema 5, urgência 5)."
+   },
+   "action_level": "Apenas acompanhamento",
+   "action_ai": "Acompanhar e considerar no planejamento.",
+   "impact_ai": "Possível relação com Localização Brasil. Natureza provável: Prazo ou cronograma. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": "Análise ou interpretação de terceiros",
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "523c675da14ad1a8",
+   "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLXZrVUR3MUlsa0Viem9QWkc0NEU5MmdWWmZoRWpGOG92QWh1Q0JsMTJrRXZtX0FqeUJDWjdjX1RFTXBIdVdpOGxVU1VVdVR1bUdudm5qNDBzbUdPM3BMTk9zUWJUSWlQTGxQMlVRemhwblBTazAwUGVyd21BU0RXRGNFVDU2b29TQzBGZXRyaUF6Z1F3RmcxLUs5S1RsM1BU?oc=5",
+   "content_hash": "b8a127796af0",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Dupla é presa com cocaína e dinheiro no Bairro Santa Vitória - Portal Arauto",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDA0ZzRQRkVrVTBIaHlVVG9tQXlNWjY4M21pQV9TRDl3WnpqM1B1cnpiZG81ZkJSRGhmakpmQmR4QzBrSjNzRGZkLTZjaUMtWTN5Q2dreVFhOV85WkhteGpDMWVQUnd6WlkzV2pEQTA5OWx0R2ZLVWFuV3hWSWlvbE5nd043ay1CUEJSSzgySzc2TFZlMHl6TEJZaE9VVDhzZFE?oc=5",
+   "published": "2026-12-06T11:18:00Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:13:57Z",
+   "publisher": "Portal Arauto",
+   "client_hint": "SANTA VITORIA",
+   "per_client_source": true,
+   "clients": [],
+   "clients_unconfirmed": [
+    "SANTA VITORIA"
+   ],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 30,
+    "level": "Informativa",
+    "justification": "Pontuação automática 30/100 (fonte 15, recência 15)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Baixa",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "3d668cdf0ee60a68",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDA0ZzRQRkVrVTBIaHlVVG9tQXlNWjY4M21pQV9TRDl3WnpqM1B1cnpiZG81ZkJSRGhmakpmQmR4QzBrSjNzRGZkLTZjaUMtWTN5Q2dreVFhOV85WkhteGpDMWVQUnd6WlkzV2pEQTA5OWx0R2ZLVWFuV3hWSWlvbE5nd043ay1CUEJSSzgySzc2TFZlMHl6TEJZaE9VVDhzZFE?oc=5",
+   "content_hash": "4f5474b3f06f",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Moduclick, caneta emagrecedora da Althaia, deve chegar às farmácias entre dezembro e janeiro - O Cafezinho",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa3VPelEzWmQza2wwU3JjTzBwTGg5Z2FxeS1QdlhsLUtGdTlyaGphc0RfRFhxWUY2X1lRZm5xNVhrR0ZjTFB4a0RmdUZOT09rLWI1LVhsZEdPQ0ViRXp1YTAwbGhzSU96YW8wX1VpZEdfTS1haGp2d0lNQjk2UG9LaTFZYWJ1ajZMenRsc0N2dk1VNHRKRXdaVGJZWURxQ2w1NlBRcWV0OF9OVTM4elFwRHNaZVdHeG5vZGhPT0dqeHMxMHA0T3FhaNIBzgFBVV95cUxQRXc0UWg3X1NScnJ3c0NHN0hFX0kwLWhHZHlWSXViU0NoNHVKazdKZ25nU1pGTjE0aWRfTWhIeGFENjZKb05QaWFZWk1HOWt4UVdmMFFxaVYyWkpxLXAxSGhiYVRxY05NeHBXSFNKYkhvckN0ZmM3QXRlX1BIM2gwbUY3Y1JFQU9zLUVtN0hIQmYxbTA1ekxhXy1INVJKd3YyOFM5TjFIZHFwYVdWd29ZeFNLT2JCN25rSWlSMjBVcjBwblpVQWtpcjNMVlN1Zw?oc=5",
+   "published": "2026-12-06T10:30:00Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:14:05Z",
+   "publisher": "O Cafezinho",
+   "client_hint": "ALTHAIA",
+   "per_client_source": true,
+   "clients": [
+    "ALTHAIA"
+   ],
+   "clients_unconfirmed": [],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 45,
+    "level": "Média",
+    "justification": "Pontuação automática 45/100 (fonte 15, recência 15, cliente 15)."
+   },
+   "action_level": "Apenas acompanhamento",
+   "action_ai": "Acompanhar e considerar no planejamento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "c16be0a04c82c821",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa3VPelEzWmQza2wwU3JjTzBwTGg5Z2FxeS1QdlhsLUtGdTlyaGphc0RfRFhxWUY2X1lRZm5xNVhrR0ZjTFB4a0RmdUZOT09rLWI1LVhsZEdPQ0ViRXp1YTAwbGhzSU96YW8wX1VpZEdfTS1haGp2d0lNQjk2UG9LaTFZYWJ1ajZMenRsc0N2dk1VNHRKRXdaVGJZWURxQ2w1NlBRcWV0OF9OVTM4elFwRHNaZVdHeG5vZGhPT0dqeHMxMHA0T3FhaNIBzgFBVV95cUxQRXc0UWg3X1NScnJ3c0NHN0hFX0kwLWhHZHlWSXViU0NoNHVKazdKZ25nU1pGTjE0aWRfTWhIeGFENjZKb05QaWFZWk1HOWt4UVdmMFFxaVYyWkpxLXAxSGhiYVRxY05NeHBXSFNKYkhvckN0ZmM3QXRlX1BIM2gwbUY3Y1JFQU9zLUVtN0hIQmYxbTA1ekxhXy1INVJKd3YyOFM5TjFIZHFwYVdWd29ZeFNLT2JCN25rSWlSMjBVcjBwblpVQWtpcjNMVlN1Zw?oc=5",
+   "content_hash": "b4000e10a2a4",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Johor Darul Ta'zim FC - Kuala Lumpur City FC, 06/12/2026 - Malaysia Super League - Ficha de jogo - Transfermarkt",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5INC1fV3p6RzZHMmpSekJXZGRNRnRZZkpFOTQwYWtOeVE4U0h0Ri0xaXh4aFNETWFEZUhDb2ctX3hFcEdtV0FmbklOeVJQd2JXNU9yNzcxQjF6TzJBRXZieUFneGxfOTF2MDlGd2RRZUk0ZXVr?oc=5",
+   "published": "2026-12-06T10:17:54Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:13:56Z",
+   "publisher": "Transfermarkt",
+   "client_hint": "ZIM",
+   "per_client_source": true,
+   "clients": [],
+   "clients_unconfirmed": [
+    "ZIM"
+   ],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 30,
+    "level": "Informativa",
+    "justification": "Pontuação automática 30/100 (fonte 15, recência 15)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Baixa",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "c4bb4625c8dcb326",
+   "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5INC1fV3p6RzZHMmpSekJXZGRNRnRZZkpFOTQwYWtOeVE4U0h0Ri0xaXh4aFNETWFEZUhDb2ctX3hFcEdtV0FmbklOeVJQd2JXNU9yNzcxQjF6TzJBRXZieUFneGxfOTF2MDlGd2RRZUk0ZXVr?oc=5",
+   "content_hash": "2d3861664068",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Aracaju lidera valorização do metro quadrado no Brasil, com alta de 13,35% em 12 meses - Click Sergipe",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWVdLd0JndmpNcDdWSzl6eTFDWnI3TEk2WWJMY0toaVFqUG9YUG5FVXhlekktenI4SGh0Zk43QmhDQVJxS1ZEdkQxRTYtcEFiSFZCRklySFE4UHVWX2ZFQURYbWpHdmZRbTlPaV9PY3NrQWRuZEJQdjlMTkpRcERJN2VuVGUwSmtXRVNYODZRZDJHSW41R0pwbXNfd0NVb1F0TGJ4UTgzcFhpaUx4QUQ2aTBFX0J0TWdKVUFVbUw1VWdlck9XcllDTXRWZjBfbXh1OVpR?oc=5",
+   "published": "2026-12-06T03:12:50Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:14:11Z",
+   "publisher": "Click Sergipe",
+   "client_hint": "METRO",
+   "per_client_source": true,
+   "clients": [],
+   "clients_unconfirmed": [
+    "METRO"
+   ],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 30,
+    "level": "Informativa",
+    "justification": "Pontuação automática 30/100 (fonte 15, recência 15)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Baixa",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "ee5645f0d55664af",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWVdLd0JndmpNcDdWSzl6eTFDWnI3TEk2WWJMY0toaVFqUG9YUG5FVXhlekktenI4SGh0Zk43QmhDQVJxS1ZEdkQxRTYtcEFiSFZCRklySFE4UHVWX2ZFQURYbWpHdmZRbTlPaV9PY3NrQWRuZEJQdjlMTkpRcERJN2VuVGUwSmtXRVNYODZRZDJHSW41R0pwbXNfd0NVb1F0TGJ4UTgzcFhpaUx4QUQ2aTBFX0J0TWdKVUFVbUw1VWdlck9XcllDTXRWZjBfbXh1OVpR?oc=5",
+   "content_hash": "af580b5a9b21",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Santa Izabel do Ivaí instala oito sirenes para agilizar alertas de tempestades - G1",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOWRfaTYzSlBXVWZRSzdrZlhJSmZ1bTFRNV9VNVNIQkxsVzR5S005Z2txZWhwMzEwV0oxUUlNVHBELXp0QVIzT2g3RWY4Ul9HcWNoMmtaTzFhSWhJR1lrMkktYWE4Q1h3bGNjMXBuUi1ZWUdSZk5xNExfS255UkYtV3IyN2tZN21hdzFPYzUyVVZqckhzOEttNkduZnBLbUF6V2JYaG1VcGdJZHFMNVMxQ09CUXlvbkJUeXRfeHR5akNJbjdYeHl1b0hFS2FpeVBrV0FWMlhYVXNGaFFiUEt0RjB2dUNIS19nSFHSAfgBQVVfeXFMUFM1NWZfTi1pRUpTclF6anpxQ0tScU9rUGU0VlBCWUIyaGNGcnllM2d0cmV2LTFFSFJfeFlabnRNWEM2VXFFOXZzMlFWWjluS0Z5TEJTX2RSNEdUajkzY0F0OEVPVnZ5aWVvZHc3WnFMUEpoSzU2R2w0NFZFcU44djZfZk1HR1d6N1RGUHhfcFBmakpSZTVxZ2V4UXk2Nlk0UERkVF8xeE14Q2U2dHg3eVJyNE5lekNFeFlONjVxeXRyX2hkN0o1Um5yaXRkYWlya0FRMXFRVHFRaDQxRm50bm5PZ3dqTjVTcGJzRmJnU2trTFpiZkd1NDM?oc=5",
+   "published": "2026-12-05T23:20:35Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:13:24Z",
+   "publisher": "G1",
+   "client_hint": "SANTA IZABEL",
+   "per_client_source": true,
+   "clients": [],
+   "clients_unconfirmed": [
+    "SANTA IZABEL"
+   ],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 30,
+    "level": "Informativa",
+    "justification": "Pontuação automática 30/100 (fonte 15, recência 15)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Baixa",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "b46d4dde851566f0",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOWRfaTYzSlBXVWZRSzdrZlhJSmZ1bTFRNV9VNVNIQkxsVzR5S005Z2txZWhwMzEwV0oxUUlNVHBELXp0QVIzT2g3RWY4Ul9HcWNoMmtaTzFhSWhJR1lrMkktYWE4Q1h3bGNjMXBuUi1ZWUdSZk5xNExfS255UkYtV3IyN2tZN21hdzFPYzUyVVZqckhzOEttNkduZnBLbUF6V2JYaG1VcGdJZHFMNVMxQ09CUXlvbkJUeXRfeHR5akNJbjdYeHl1b0hFS2FpeVBrV0FWMlhYVXNGaFFiUEt0RjB2dUNIS19nSFHSAfgBQVVfeXFMUFM1NWZfTi1pRUpTclF6anpxQ0tScU9rUGU0VlBCWUIyaGNGcnllM2d0cmV2LTFFSFJfeFlabnRNWEM2VXFFOXZzMlFWWjluS0Z5TEJTX2RSNEdUajkzY0F0OEVPVnZ5aWVvZHc3WnFMUEpoSzU2R2w0NFZFcU44djZfZk1HR1d6N1RGUHhfcFBmakpSZTVxZ2V4UXk2Nlk0UERkVF8xeE14Q2U2dHg3eVJyNE5lekNFeFlONjVxeXRyX2hkN0o1Um5yaXRkYWlya0FRMXFRVHFRaDQxRm50bm5PZ3dqTjVTcGJzRmJnU2trTFpiZkd1NDM?oc=5",
+   "content_hash": "840b71654d57",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Joaquim Távora e Praia do Futuro têm alta valorização do metro quadrado - G1",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU29nLUJ3WEtQdjJoNkpfRjZ1eDBQamh1NmJ6MnVVYnhzNi1PUTJHbEFGSzNOQVJJd2oybmljZ0dFaHBxS0hENXpZOFhYTVRYUmx0bFAwYl84R1FfcDdnT3dlZ0NhbGhQaEpWQlllWjJqVlZ4R0VRTmtQVkxFWGE1UXFsLVhtUnZUU0R5aXdRNkZBeEVKXzNBQldrb3BGZnBnM3ZXS1JzRW84MVRNSHNNWGNlSW5rbV9Zelh4X281WXdaUmpBa0NpNGhVVUxwSjZxazJ4MG9OWTR1UEHSAeoBQVVfeXFMTlhidmZvY2RYbzVXWDlJZzViQVJpLVRYd3JqZnFVR0ZfQ1BtTl9Yc0cyZG42Ny1LUHVhTUd4REswNFduZFVxT0Uyai1rVGxweXFlRTh5QzF0N0NmMUs4Qjc3MkdWajl0dGpKMWJ5X1IyTHBtWXBJQm5qdXdKb0dFdVJDbU5QME1jOG1tMW9VbmtXT1FuMzlySmVabmx1NExzUFBTSUh5cUQ2WnFTeWplU0Vndml0amM3b1lVeFhDMzl5UDZHLTVTOEJQVnhzSkU5VEQzckcycXJSS1RKYmwyQm1mQ01WNk1GMmJB?oc=5",
+   "published": "2026-12-05T23:01:32Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:14:11Z",
+   "publisher": "G1",
+   "client_hint": "METRO",
+   "per_client_source": true,
+   "clients": [],
+   "clients_unconfirmed": [
+    "METRO"
+   ],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 30,
+    "level": "Informativa",
+    "justification": "Pontuação automática 30/100 (fonte 15, recência 15)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Baixa",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "134f988f204d66a0",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU29nLUJ3WEtQdjJoNkpfRjZ1eDBQamh1NmJ6MnVVYnhzNi1PUTJHbEFGSzNOQVJJd2oybmljZ0dFaHBxS0hENXpZOFhYTVRYUmx0bFAwYl84R1FfcDdnT3dlZ0NhbGhQaEpWQlllWjJqVlZ4R0VRTmtQVkxFWGE1UXFsLVhtUnZUU0R5aXdRNkZBeEVKXzNBQldrb3BGZnBnM3ZXS1JzRW84MVRNSHNNWGNlSW5rbV9Zelh4X281WXdaUmpBa0NpNGhVVUxwSjZxazJ4MG9OWTR1UEHSAeoBQVVfeXFMTlhidmZvY2RYbzVXWDlJZzViQVJpLVRYd3JqZnFVR0ZfQ1BtTl9Yc0cyZG42Ny1LUHVhTUd4REswNFduZFVxT0Uyai1rVGxweXFlRTh5QzF0N0NmMUs4Qjc3MkdWajl0dGpKMWJ5X1IyTHBtWXBJQm5qdXdKb0dFdVJDbU5QME1jOG1tMW9VbmtXT1FuMzlySmVabmx1NExzUFBTSUh5cUQ2WnFTeWplU0Vndml0amM3b1lVeFhDMzl5UDZHLTVTOEJQVnhzSkU5VEQzckcycXJSS1RKYmwyQm1mQ01WNk1GMmJB?oc=5",
+   "content_hash": "402e1805bb61",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "O verdadeiro desafio da Reforma Tributária é explicar o cálculo - www.guairanews.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZjhVU3Z5dXlydVljMjE5THU4N3FZTWZabmp5TWRnMEV1SUYtUUFyOEhMOTJiMC14WVlodjNhQnVjYldMbW1aTHc3a1JaQmJSZEMxaEZsSWlxdi1FcU5GRUFNQWxkeHUyVVFnc0dLdjBwOFNxNVlreXI2VVZtNlBVcDIta2F4X0ZHUVU3My0wVko?oc=5",
+   "published": "2026-12-05T21:53:05Z",
+   "published_confirmed": true,
+   "source_id": "gnews-sap-reforma",
+   "source_name": "Google Notícias — SAP e Reforma Tributária",
+   "source_authority": "journalistic",
+   "source_category": "reforma_tributaria",
+   "collected_at": "2026-12-06T22:13:14Z",
+   "publisher": "www.guairanews.com",
+   "clients": [],
+   "clients_unconfirmed": [],
+   "categories": [
+    "reforma_tributaria"
+   ],
+   "tags": [
+    "reforma tributária"
+   ],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 35,
+    "level": "Informativa",
+    "justification": "Pontuação automática 35/100 (fonte 15, recência 15, tema 5)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": "Análise ou interpretação de terceiros",
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "f7073527575327f6",
+   "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZjhVU3Z5dXlydVljMjE5THU4N3FZTWZabmp5TWRnMEV1SUYtUUFyOEhMOTJiMC14WVlodjNhQnVjYldMbW1aTHc3a1JaQmJSZEMxaEZsSWlxdi1FcU5GRUFNQWxkeHUyVVFnc0dLdjBwOFNxNVlreXI2VVZtNlBVcDIta2F4X0ZHUVU3My0wVko?oc=5",
+   "content_hash": "484a0960c1bf",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
   {
    "title": "Campeonato Municipal de Futsal de São Martinho conhece seus campeões em noite de grandes disputas - querenciaonline.com",
    "summary": "",
@@ -42,7 +596,99 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTy13czRlTVU0bVFmc1ZkMVRBV1g2WnR1ZjFiNHpqd2VvX2s2RFZvME9HWXU0dWNna2RzanM5dUNEQ2xqbkRRczV2Yng3eEc3RWY1S2JiYW5hUVFfY3JKdHp1RTZ5Q3VVSGFzTVZMNzBGWl9mY0JJVnRGc0oyNjQtalpMZ2hXTVBVenJ2akJJejhtQmRyNE9aVktkYUVlNldsR0dLY1hFc0N2M3BPQncwall2WVdtZFZYdmdxTEx1Z3FZR09uSUE5b20talRUTlZhc2hXS093?oc=5",
    "content_hash": "dee2aee7c88b",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "TVC:HSI Imagem do gráfico por vcp2027 - TradingView",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fTl9UZlJZdjdQemh5MC0teW52NmxSMUlqcmM5Z3ZRanFjUkZDNXRkVjF2NGFfSlFPdjlnYkxrZFJFNTRRZTRRSl9EOE50MEE?oc=5",
+   "published": "2026-12-05T16:43:37Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:14:14Z",
+   "publisher": "TradingView",
+   "client_hint": "HSI",
+   "per_client_source": true,
+   "clients": [],
+   "clients_unconfirmed": [
+    "HSI"
+   ],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 30,
+    "level": "Informativa",
+    "justification": "Pontuação automática 30/100 (fonte 15, recência 15)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Baixa",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "b7010baf8966a162",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fTl9UZlJZdjdQemh5MC0teW52NmxSMUlqcmM5Z3ZRanFjUkZDNXRkVjF2NGFfSlFPdjlnYkxrZFJFNTRRZTRRSl9EOE50MEE?oc=5",
+   "content_hash": "76edb08dd616",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "TCU calcula CBS em 11,3% e CAE analisa o número a uma semana do prazo - O Cafezinho",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1ZmeGtyc0picDdXVTk1eERJZmdfcnYtcU9ObzFoOU14azlLU0xwdE5RLUFVelVmYmF3WF9ZMXcxUGhqYnJRLTlGRzg2QTV4eXM5R1BCN0lyalpMdUZmZ3dFQUhzNVJKaXBvdlRRR0d4M183Zm5zc1hnUlBHdG9ZWXFpWmp0eFFGNzZXY3FRNXNWVmM1YV9JNWg5ZnhBbWY1ZTRpNWlnNWFPUdIBrwFBVV95cUxQeDZzRDdQWTZTVFRib3Y5ai1YN0VuTjAtVEtYMEFCV05DYml1UWJTYnpjdUp0d25BNnRVaVZJczRjcnBLRnN6ZXEtZm82elZ4VGhwU21zSDVqUDZsSVhVaGgwMjdMWXUzQXk4WHZPZ0VXcnRnOXlqaXJqQWFKTS10OENKa1lQTzYycVMyN295azJLWFptNkpjaDVEYk5KNTZ6Qjk3N3NycTdENEt5aUtF?oc=5",
+   "published": "2026-12-05T16:23:00Z",
+   "published_confirmed": true,
+   "source_id": "gnews-sap-reforma",
+   "source_name": "Google Notícias — SAP e Reforma Tributária",
+   "source_authority": "journalistic",
+   "source_category": "reforma_tributaria",
+   "collected_at": "2026-12-06T22:13:15Z",
+   "publisher": "O Cafezinho",
+   "clients": [],
+   "clients_unconfirmed": [],
+   "categories": [
+    "reforma_tributaria"
+   ],
+   "tags": [
+    "CBS"
+   ],
+   "sap_modules": [],
+   "nature": [
+    "Prazo ou cronograma"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 40,
+    "level": "Média",
+    "justification": "Pontuação automática 40/100 (fonte 15, recência 15, tema 5, urgência 5)."
+   },
+   "action_level": "Apenas acompanhamento",
+   "action_ai": "Acompanhar e considerar no planejamento.",
+   "impact_ai": "Natureza provável: Prazo ou cronograma. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": "Análise ou interpretação de terceiros",
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "714caf703a4198e0",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1ZmeGtyc0picDdXVTk1eERJZmdfcnYtcU9ObzFoOU14azlLU0xwdE5RLUFVelVmYmF3WF9ZMXcxUGhqYnJRLTlGRzg2QTV4eXM5R1BCN0lyalpMdUZmZ3dFQUhzNVJKaXBvdlRRR0d4M183Zm5zc1hnUlBHdG9ZWXFpWmp0eFFGNzZXY3FRNXNWVmM1YV9JNWg5ZnhBbWY1ZTRpNWlnNWFPUdIBrwFBVV95cUxQeDZzRDdQWTZTVFRib3Y5ai1YN0VuTjAtVEtYMEFCV05DYml1UWJTYnpjdUp0d25BNnRVaVZJczRjcnBLRnN6ZXEtZm82elZ4VGhwU21zSDVqUDZsSVhVaGgwMjdMWXUzQXk4WHZPZ0VXcnRnOXlqaXJqQWFKTS10OENKa1lQTzYycVMyN295azJLWFptNkpjaDVEYk5KNTZ6Qjk3N3NycTdENEt5aUtF?oc=5",
+   "content_hash": "f59976fcf959",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -86,7 +732,53 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMzlzMTNuQVQ4QXU4alNBbjJSOUdyaXVvemZXeWNEN29OOElXVmFuVjlEb3RtZ1dnUUE3RUIyVVUyMDNGdHRiZ2dRaS1jcDJ6SlNFOUxQdzkwZWIzOTRBaWV1cXNUcnR2TWNkdll4dzRsdF9QaUlzX2hMRG1fNkJBdFBhMGVVdERxU1E?oc=5",
    "content_hash": "38573c12d3ea",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "São Martinho: mulher de 65 anos é resgatada após capotamento - Stylo FM",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXcyQzVJMFhYSWNubUtFajVMMXBrVWpEaC1EWV9IMEJneWNWNW9ZWXd6UTZZUGs5TmFReDhaYWFwNlhFNTJOYmp5T0NaUXk3Mk9XdGJWWDROQW1LdnhpSzl5a3BoTzkxUlUwUjhyZHI3Um15aHhnMDZJZEpldlFWODFCVnZQUURRZUtFTkUyaWlKbjhvaDNXc0g2b19na0Fo?oc=5",
+   "published": "2026-12-05T13:22:00Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:13:35Z",
+   "publisher": "Stylo FM",
+   "client_hint": "SÃO MARTINHO",
+   "per_client_source": true,
+   "clients": [
+    "SÃO MARTINHO"
+   ],
+   "clients_unconfirmed": [],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 45,
+    "level": "Média",
+    "justification": "Pontuação automática 45/100 (fonte 15, recência 15, cliente 15)."
+   },
+   "action_level": "Apenas acompanhamento",
+   "action_ai": "Acompanhar e considerar no planejamento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "53e4baad84f27834",
+   "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXcyQzVJMFhYSWNubUtFajVMMXBrVWpEaC1EWV9IMEJneWNWNW9ZWXd6UTZZUGs5TmFReDhaYWFwNlhFNTJOYmp5T0NaUXk3Mk9XdGJWWDROQW1LdnhpSzl5a3BoTzkxUlUwUjhyZHI3Um15aHhnMDZJZEpldlFWODFCVnZQUURRZUtFTkUyaWlKbjhvaDNXc0g2b19na0Fo?oc=5",
+   "content_hash": "57ba400ab79b",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -132,7 +824,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa0JoWlVmdEdJNHlhYjc3aGxCMjJNZDZqSmtJa2p4eHllMnhKRHdydTdsdFF4Qk5pRjdNUzhwZHdtMnVNZkpNZjNYbkR4U2RpTHFvTEd4Qmt3ZGhkdGxkVS1RVlNHZFk1WDktdHNqbTVvR2ZEM3lGc3VOVTJ0UENoU0VSa3lVaVNBYjVqMm9sbWFiTFN50gGcAUFVX3lxTE9WZEJiUzUtdUpyU3JPSHJNMnVGTWU1QmJOWVNMcDVuSDRzZEt1SXZzNzZpWUxPV2tJSENvdXU4aGZ3MGllY1A4LThOdW1EYkFsWWs0bVZuRkJ2bmZCSi1RT2xkTVA4amQyRFlRYjgybUdKa1pCTXFiOXA4ZU5WYjdETXp3UndkUWMzM0tOMmJ4NnRtZGsxNEhDSUZacA?oc=5",
    "content_hash": "c40c7d4eba91",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -178,7 +870,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMWNjR2lKX2ZnWlpZU3o1cjZJYlhVdFYxMDdiN1IybkZKc2ZSWGJsWkxadUxFQzllTTVQaHdzU3FDLWNoSm1EVENFeHJKTUJfNTNaUEZKRm5wUUJhR1NwMGZETE15Zk1FSWNkbE1TSXJVSHZHYlZlRXc1VVp4ZEtvb0ZuNlBiLVRFdTJmU3hWTXR2SlVLYkcxajVMWER5S0FBWUZ6bU1kcndCT2Z6RmRGYU5tZVNXaDE4bXFxZnM4eUxyM1c5b29Rcll6MTl1VmRqUGlWalVncHhVODh5eHhj?oc=5",
    "content_hash": "1c2cf1ec7161",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -224,7 +916,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ2hNNWhJNzZQUk9QWXVJV1VkaFRId1lHVXdIMGltbUhpNzZGbUZzMnlHRUJ0ajNwbXpsTk92MXlXM0hycUNKSUF3YkRGaGF4Zkctd0ZyOENKamFnM2dtQVM0OTZGYUtjVWtiWV9kcVYxTnNCbWo3SktUU1Z1OUp0ZDFVeEstVU0yT2lTSVBnSTFfeUdLdWtLd0VwVW1IUWJR?oc=5",
    "content_hash": "3dd771500d29",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -270,7 +962,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHBQcXdESUVzWmRqOXMwenJFaUExUTcwX3ZlU091YWkzRlFwaVhaM0NSS0lkOThLVGZKOGxZa3JGN1dncmpJTHJhMEpTOHE5azFqRkZRRGw5SFFaWmhkOTgyWDFRLUx6OEdRaUh6UjNkRHJpMHpDdWltT1RncjctVmJ1RUVvYlpFNDVNMUY4R013ejRJY3FNdWc0Qk1wY3k2SkgyempGX1QyOE40UjBUVGFYQkY?oc=5",
    "content_hash": "1ba1efc28fb4",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -320,7 +1012,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZVlJLU52YnljVUtpNDlSV1dXMTVyT1VpOGtpMUJBWHpIblN2LWZac1RVTnlGTExLN0w4Y3didXRiUkFhd1Qyd0FxUTdrSC1mR1J4SXF4S0xTdGVPc29DanAxQ2xpcXNIc1RZRVNzNU14cHgyQnpwT2ZIOUkyZkU4STR5VnI5ZUZJOHEzSmlMNzkwVG9hbGxJVzhGRl91SnpnZzFXQ2ItUHZsZXhr?oc=5",
    "content_hash": "30500ea78082",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -366,7 +1058,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1NCVjFlQVo0SkdJV19SNHNWVmNfRFNIUHBIZlhXVlQ5dHlkb1RpSC1SYUJQOTdrVklhME5jVjYzUm5sUUg2M1lJNk43b01ZU1drOFpkQkJMZFdyZ1ZmRkxHX3ppaXRIS1pQMTBhYllMN2ppYnRIcmlHaV9TSU1CWmQtOHUwbUl2UU1sUlJjTWNMc2lwUllqSnZDVUFIbW1SZHdR0gGYAUFVX3lxTFBmSXJXMGYzNkJycXMtb0ozbllkWmNhWkNqa1hIYXltMkkyOEwwVHh6SXFnYzVWWUdLMlF2LWlmMGRNam9VbTZnbUUtWlREUElUZXlLZElzUXF3RGlWMmYtRHUtMEFueTB3Wm9YcVR3WnpBeTNfM3FCWGhfTzUzY080amdmN2FTcnpvN3lJVjhmZFVrMmpWYXpW?oc=5",
    "content_hash": "ac675433cb3e",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -412,9 +1104,14 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWTBOSDAtREdVRUVmNUpHZ080U2V0OXZSRDY2ejZsLUsxVnpyaW5nLWxna3poQXpfeWFtVHdJeFZ2S1hoRU9Nc0xyVWNmTU81OEgwdmMzVzlGYlJqRUZDV2NzU1BYdERBWlZnMFNvSWNTUHNGNDVOcndHNVEwQzJqZ3VqNmZpVUNQUDBTZnVXNG1NSlZDNG1jc0I2a1JUNFd1YThKMTBNb0FRSEM0b1hXbWxjV3Uzbm1jbFlKTUY0Z2hRNGg2MTRuaWFUckdoTTlU?oc=5",
    "content_hash": "54c1df38f05e",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
-   "also_in": [],
+   "also_in": [
+    {
+     "source_name": "Google Notícias — Carteira de clientes",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRTZQd204cEdQYUF1NkE2VTRNU2FBdUNmRGY1bHpPSTZhZXJ3azBnbmczOVluMXlhV0xkTjJFT0JoTUo2T2xVM0ZaZUJnUUt0Vk9MQ2xhZnpZMFdUZUhJNTVyY3cwc2VYTWw5RlU5b2gwRF8ybDJEZjN6TnFNb2FnYkNxZHNPSTExMkV0TmpSXzFkMW53UkZoaGlxX24tcGxuODFIdFhVRkY1N1NHM0RGZFBoV1dOR0ZfaHFYd2RCSV9ic0RBNzFkRkdybFVFX0d3OE82Zmln?oc=5"
+    }
+   ],
    "history": []
   },
   {
@@ -458,7 +1155,55 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUJTSmtWdXBCLUNRcnVPMjRGUTVURFZlVGhJVGRkdmQ4Nlo4VkZxemxVWkhoTVlReHViZmtTSlBzVVlVVExDd3JfN2cxSE5QNEVPNUx5RHRSQkprbWIzMkRJaHdualZVbVd0eEJ6SkFDdTdPVDNVdFlBQUZXRDNwWEpFS2l2aC1IdndDUlkyODNhVTR1aHYybXFiUE0yWFlyRDBIQg?oc=5",
    "content_hash": "31dfd7c311e8",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Chef morre após ataque no metrô de NY; acusado tem 12 anos - UOL Notícias",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcmpua0NzeEx0eTRrdnFHVTJkOVIydUVuMVBHb2E0dzZHbDNhSC1jTFpFWWFRR3R5TWxuSXFmc1UtYTZXTmlEclhwd05menUzOWFjZnM1Vkc5MjAwY3BzcmpXemo4cVpXaG1oZ09JZVVMMlBvckt6ZWNTZUszTHpqNWQ5Z1NfZXlSV3dzSEY0cS1ZNHJTeGVHMC1FM0tlRm9vSDFKdUVCZVNuNzZMUzZOTFNJYXZFY1B2ZXRrSmJ0WENWaUF1WTNRb0VTS0w?oc=5",
+   "published": "2026-12-05T09:22:53Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:14:11Z",
+   "publisher": "UOL Notícias",
+   "client_hint": "METRO",
+   "per_client_source": true,
+   "clients": [],
+   "clients_unconfirmed": [
+    "METRO"
+   ],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [
+    "Risco ou limitação"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 30,
+    "level": "Informativa",
+    "justification": "Pontuação automática 30/100 (fonte 15, recência 15)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Natureza provável: Risco ou limitação. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Baixa",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "6e0236be5754c8b6",
+   "canonical_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcmpua0NzeEx0eTRrdnFHVTJkOVIydUVuMVBHb2E0dzZHbDNhSC1jTFpFWWFRR3R5TWxuSXFmc1UtYTZXTmlEclhwd05menUzOWFjZnM1Vkc5MjAwY3BzcmpXemo4cVpXaG1oZ09JZVVMMlBvckt6ZWNTZUszTHpqNWQ5Z1NfZXlSV3dzSEY0cS1ZNHJTeGVHMC1FM0tlRm9vSDFKdUVCZVNuNzZMUzZOTFNJYXZFY1B2ZXRrSmJ0WENWaUF1WTNRb0VTS0w?oc=5",
+   "content_hash": "a164f19b9e64",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -550,7 +1295,56 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYjgzWmlBNXdHQ3d0MXFESTF3UzlSbEZ3VDFNWHVjb1A2a2ZmVHp4ZFMzMURSYzZkTkZncnhCVEgyaDBCV1VIWWoyMXZLRFVqSW55anNFQTlvcE1YZ1ZmVklacDBKQVpZQ3BIZ25zYnR2UkRIVG1hQ2NMN1pFMWhjWHJUS3NzcHV2S2M4dVJnblNMYm9ZLU1KbF91M0tUcEdfdHFvazFsUmx0bHF5UTBIVC0zQkFXcGllZFEzV05OY1N2R0dOSDcwcHFBRHh5VGpv0gHfAUFVX3lxTE1BQjh3dFd1eENJZ2hnVXR2R1R3MUNYUlpuTkcxR2VJZVRYdHhtSndCNUpVa0tUcTJaeEZtaGtIUUY5STExQkg5X2lGRlNxTXA0S0xxcXdObERFYzJRZ3YtVndob2xnSldYV25wOFNSWWtGWEd5b0VWSU9FSkpPWFJSS3kzUWx0TkVMWXpiZ1BNejloQTA4bkk3UjYwTFY0MnBtWFJMYWdPelJIeTFMYk5MOERpTlRzR2RlSHJ5SWplQnpwRFVMNU1UWGc2VTZ4d1ctQ3NmWU5fbUhnQWRSdm8?oc=5",
    "content_hash": "921a7466bb81",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "FDA aprova biossimilares de denosumabe Sybdensi e Fidoncy da Dr. Reddy’s - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2c1dElWNFNYeC00Sk9jY1VncTIyamdZd1BvRmptLXd6Q2hwa3BIOENMcEVOaDQ3QUNkQlpnbWNnQUhoX0dSMHZxaXhieGVoa2VNVzlMVWZkT2xKSS1hdzlfVnJaRHZuUXoyM0lxMHJweUZzTjhpbGU1R3RfUl93ZVk5TmI0RGg5am9NbDJQSU5UWlVJNVU3ZERhVTNnb0RGZGE1UGJUenV2dDhkYl9PV2dRUTlvMlJ2bWp4a2JhOFBzYjY0?oc=5",
+   "published": "2026-12-05T07:21:00Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:13:27Z",
+   "publisher": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "client_hint": "DR.REDDYS",
+   "per_client_source": true,
+   "clients": [
+    "DR.REDDYS"
+   ],
+   "clients_unconfirmed": [],
+   "categories": [
+    "clientes",
+    "mercado"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [
+    "Oportunidade de negócio"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 45,
+    "level": "Média",
+    "justification": "Pontuação automática 45/100 (fonte 15, recência 15, cliente 15)."
+   },
+   "action_level": "Apenas acompanhamento",
+   "action_ai": "Acompanhar e considerar no planejamento.",
+   "impact_ai": "Natureza provável: Oportunidade de negócio. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "c06262950f2078e9",
+   "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2c1dElWNFNYeC00Sk9jY1VncTIyamdZd1BvRmptLXd6Q2hwa3BIOENMcEVOaDQ3QUNkQlpnbWNnQUhoX0dSMHZxaXhieGVoa2VNVzlMVWZkT2xKSS1hdzlfVnJaRHZuUXoyM0lxMHJweUZzTjhpbGU1R3RfUl93ZVk5TmI0RGg5am9NbDJQSU5UWlVJNVU3ZERhVTNnb0RGZGE1UGJUenV2dDhkYl9PV2dRUTlvMlJ2bWp4a2JhOFBzYjY0?oc=5",
+   "content_hash": "bbd0c2898c4d",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -598,7 +1392,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTXJFOXZsU2dTcEt3WWt3Zk1VMDJ3NFJOYUEzZ0xGcWoxTnUyd1V5dlBjR21GWkdEZkNka0t3TTk0VE90aFd3aUw3TU00STlvYW1oUE5jZXRZemQ4UlBFRlBBTEdwbUlCX2ZXel9xanVPdERRSlFuY3pid192cGp3SnBXMWZZOGpSM2hfYmZhaGlGZ1RfQVZfYVljLTlnVF9kenR4Q0h5ZWrSAa4BQVVfeXFMUGdNcG8yU1EtZW5sQ2k0UVFWX3FGT3RTZjdtN1pQWTBIZlI2R0YyeEk4WXhVVlRqSXRRckJXMHhfTjA1OWdxdzl2cjZaajlVSXJPNWxqQnYxXzhtWXVEdXExSEM1S0dkYXFFaTJXRGVpMGFORDdXbnZtZllUTW9fWlV2eDlTWmZrX05CWHY1djMzTFNzTU1uVXp2QUdpTkhjYWY4VDBZX0NHNzlpMjRn?oc=5",
    "content_hash": "6804e86667a2",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -644,7 +1438,55 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT1NlZGhiamIwZTRqei0zUkNxbVR4V2xNZjhVVjFKUnBUWlpablBWaWNfUGh5T2VkNFRNM2dYdks0TUl5b1hIMk5FcnNVQV9UbVBGRkN2RU9oMlhKeFR6SW55OW5ubGtnRzRTVGVpR3VWdFpibThfcXFZeDFVYVpaQTROQkRGNWJSYjEtSTNGR243a2tHSXpjYnRxRF9Eb0JnWGl4dldfWlBFYll5bzFvcVFXSnVwbVNjX282b3JaRFZlQlk?oc=5",
    "content_hash": "c9756df6bd65",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "AR São Martinho U19 vs. Nogueirense FC U19 B – resultado em direto, confrontos diretos e equipas iniciais - Sofascore",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTNRc01EQ1FxZUswV2YzQUtPSE5lNlFmVVdHVzc0QnFOaFhXY09xSzh4UVpiVnoxQkx1aE1LODV1NkVKNVY2bDlJZVpmVndCWGpIREptNDloNW1nUE5kVUtJaU1MOERuZUNEdXpKblNqcl9KV1BsMlVYMHctM21kaldCM2lXa0xXU0JnT1laaTBsOFdXY0dwVzdMOA?oc=5",
+   "published": "2026-12-05T06:30:00Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:13:35Z",
+   "publisher": "Sofascore",
+   "client_hint": "SÃO MARTINHO",
+   "per_client_source": true,
+   "clients": [
+    "SÃO MARTINHO"
+   ],
+   "clients_unconfirmed": [],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [
+    "Notícia corporativa"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 45,
+    "level": "Média",
+    "justification": "Pontuação automática 45/100 (fonte 15, recência 15, cliente 15)."
+   },
+   "action_level": "Apenas acompanhamento",
+   "action_ai": "Acompanhar e considerar no planejamento.",
+   "impact_ai": "Natureza provável: Notícia corporativa. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "55975850374fc715",
+   "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTNRc01EQ1FxZUswV2YzQUtPSE5lNlFmVVdHVzc0QnFOaFhXY09xSzh4UVpiVnoxQkx1aE1LODV1NkVKNVY2bDlJZVpmVndCWGpIREptNDloNW1nUE5kVUtJaU1MOERuZUNEdXpKblNqcl9KV1BsMlVYMHctM21kaldCM2lXa0xXU0JnT1laaTBsOFdXY0dwVzdMOA?oc=5",
+   "content_hash": "2b35c788a4ec",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -736,7 +1578,58 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRlJ6b1o1MVoyb0R5Z0tkWjF4bkRMWWRHR2RZTHVLazBnckNsTTBqaGZIRTYxamZ4U3k4Q3Q3ekE5R0tKRV9rRHdhdDFWT2RTNTU2U1VkRlJ2cFNFX1p3bUl1N1hLLURJQ2prT3VkNVNDY2xCYWk5MWxJNUZpVjZSazE0ektTSFlXa1VaZU9yZmY2R1U2QjIyd3VHNEVBZ0ZmWDZBcEVqR0U0LV9LRElaaTVVQWdZNFpVSk9VSmQwTEgzUlk?oc=5",
    "content_hash": "b1a2b11c5387",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Receita Federal e CGIBS aprovam notas técnicas de NF-e, NFC-e e BP-e para a CBS e o IBS - atlaspublico.com.br",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkRqdGgyTjM3TnA2eW9PZVFyLW53ZG1lR2hVbFpkQXFhS29RVVhqUnFuclE1QmQteFVFX1R2dlBjN3ZhalN0ZDFYREhJWTNVZHRyTllJcl92TWYtSUxaUVg1eVk2WWQzdWIzbGwyM2hNblN6N2ZnWWtvenZLc0VtOTNJb1JSZ3BLTDNmRW0yRGRpX3ktc1NWc01pSHVvZGtJX2hNVA?oc=5",
+   "published": "2026-12-05T01:58:00Z",
+   "published_confirmed": true,
+   "source_id": "gnews-sap-reforma",
+   "source_name": "Google Notícias — SAP e Reforma Tributária",
+   "source_authority": "journalistic",
+   "source_category": "reforma_tributaria",
+   "collected_at": "2026-12-06T22:13:15Z",
+   "publisher": "atlaspublico.com.br",
+   "clients": [],
+   "clients_unconfirmed": [],
+   "categories": [
+    "reforma_tributaria"
+   ],
+   "tags": [
+    "CBS",
+    "IBS",
+    "NF-e",
+    "NFC-e"
+   ],
+   "sap_modules": [
+    "Localização Brasil"
+   ],
+   "nature": [
+    "Notícia corporativa"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 50,
+    "level": "Média",
+    "justification": "Pontuação automática 50/100 (fonte 15, recência 15, tema 20)."
+   },
+   "action_level": "Apenas acompanhamento",
+   "action_ai": "Acompanhar e considerar no planejamento.",
+   "impact_ai": "Possível relação com Localização Brasil. Natureza provável: Notícia corporativa. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": "Análise ou interpretação de terceiros",
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "d33826dc29e25ae3",
+   "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkRqdGgyTjM3TnA2eW9PZVFyLW53ZG1lR2hVbFpkQXFhS29RVVhqUnFuclE1QmQteFVFX1R2dlBjN3ZhalN0ZDFYREhJWTNVZHRyTllJcl92TWYtSUxaUVg1eVk2WWQzdWIzbGwyM2hNblN6N2ZnWWtvenZLc0VtOTNJb1JSZ3BLTDNmRW0yRGRpX3ktc1NWc01pSHVvZGtJX2hNVA?oc=5",
+   "content_hash": "7ca4678e50c5",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -782,7 +1675,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95WmhEWVVuTjNvLUdwRG14RURFcTdibDVvLW1TY1B4TVg3aFhwUk9zaF9hZUlxTlNvbU8yZEs3Vm92a0laWEZBbDJlTGdtNV9sMlR6N1N2X19mUFRSYmt5UFZZTmI0dVhzOTdVR0E0YXlzUQ?oc=5",
    "content_hash": "24d01aff78fb",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -874,7 +1767,101 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUE15VjByMThDUTZObkFXbWlGNGZ5TFY4OS1KdnNtWlRIQm9UaXRVenNIQU1oelBiOWFDV2lNem5LUC1qeWRKTHVsNDVvVVRFMVViNVBUZm9kNXUwWElCQ2tQN1dXU1ppYVZVNEkwX3lMT01mV1BlMVRtQU1icFdUX1pTd3RCY2FOOUpJTkduLVhtaGV3NVdSd2xQT2RuSER3eW1BN3RKWGh3UHBueF9rYVN3MlUxQkFfRHZXcDBVMmR2cWZzYi02TjNWd1lVMjNQZTd1SE5xNA?oc=5",
    "content_hash": "f0b88defe689",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Metrô e trens de SP terão operação de 24 horas para o Primavera Sound - CNN Brasil",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVS1LLXdHc2oyQWVvdnYxWGw4eV9iOTdkOUNVWjRMa1Z4dG16RGFMX2FjYlJCZEFfMDhsT2JBZ3p4NmFwZlR1cTZWUngwVW9VX3J5LTBVRG1RTVA1TFBZRnFpYmFkMUZHdTdTRTBIUUdvQldpRnVzT1ZPMDhMeWtpblRyQWVhT0V0QXI0eTM3anFQUVdLNjhyYzdNYWdrd2hJYUVocEhNRjBVbE5JU3A0c3dDaTVOTHpJTUlr?oc=5",
+   "published": "2026-12-05T00:40:53Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:14:11Z",
+   "publisher": "CNN Brasil",
+   "client_hint": "METRO",
+   "per_client_source": true,
+   "clients": [],
+   "clients_unconfirmed": [
+    "METRO"
+   ],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 30,
+    "level": "Informativa",
+    "justification": "Pontuação automática 30/100 (fonte 15, recência 15)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Baixa",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "d5c4d329c13d9073",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVS1LLXdHc2oyQWVvdnYxWGw4eV9iOTdkOUNVWjRMa1Z4dG16RGFMX2FjYlJCZEFfMDhsT2JBZ3p4NmFwZlR1cTZWUngwVW9VX3J5LTBVRG1RTVA1TFBZRnFpYmFkMUZHdTdTRTBIUUdvQldpRnVzT1ZPMDhMeWtpblRyQWVhT0V0QXI0eTM3anFQUVdLNjhyYzdNYWdrd2hJYUVocEhNRjBVbE5JU3A0c3dDaTVOTHpJTUlr?oc=5",
+   "content_hash": "ca9aaaf5a443",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Reforma tributária: Receita detalha flexibilização das regras da nota fiscal - Exame",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYTFaV0pXblNhQTZjRTZYS0JoNkI1X3lON19Ydk1oaUp2bE5kVk83SzdZUjJuUUltSTFjSXlfOE5kOElhRnAyeUJvcDVkOFZZT05ub2hHa1FKRUdyWnVlYXowNTRabEd4SHQyWXI3UUFKS0VFZm5MVWtoRjI0bDlmdTFSTUZaLW1kcGJMWDRQNWdCekVsby1DUE8xMkZMaFBzREwtR1N3?oc=5",
+   "published": "2026-12-05T00:18:34Z",
+   "published_confirmed": true,
+   "source_id": "gnews-sap-reforma",
+   "source_name": "Google Notícias — SAP e Reforma Tributária",
+   "source_authority": "journalistic",
+   "source_category": "reforma_tributaria",
+   "collected_at": "2026-12-06T22:13:15Z",
+   "publisher": "Exame",
+   "clients": [],
+   "clients_unconfirmed": [],
+   "categories": [
+    "reforma_tributaria"
+   ],
+   "tags": [
+    "reforma tributária"
+   ],
+   "sap_modules": [
+    "Localização Brasil"
+   ],
+   "nature": [
+    "Notícia corporativa"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 35,
+    "level": "Informativa",
+    "justification": "Pontuação automática 35/100 (fonte 15, recência 15, tema 5)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Possível relação com Localização Brasil. Natureza provável: Notícia corporativa. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": "Análise ou interpretação de terceiros",
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "d8de6677d8f71484",
+   "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYTFaV0pXblNhQTZjRTZYS0JoNkI1X3lON19Ydk1oaUp2bE5kVk83SzdZUjJuUUltSTFjSXlfOE5kOElhRnAyeUJvcDVkOFZZT05ub2hHa1FKRUdyWnVlYXowNTRabEd4SHQyWXI3UUFKS0VFZm5MVWtoRjI0bDlmdTFSTUZaLW1kcGJMWDRQNWdCekVsby1DUE8xMkZMaFBzREwtR1N3?oc=5",
+   "content_hash": "c275a89ed03c",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -922,7 +1909,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWGdmS2Y0NXpIc05RbFJsUVgxLXVmTldJamEzTFUwTHhZWE1rSWlSNlRBRGhvTkxOR211RGo5TWk3NFUtTkU3cFZfZUR1N21zU3dQaW1CNWdlQkVrNmJtRUZ4a2oxSTdpckd6ZzNwRXc1b3lfcDJwbEZJaGhqTW5OcS04Q1U3TzlfRld2RGNwRE9JT0VQMEpiYVhVUkRrRnNTY3hYT1IzOE0tWVJyM180Q01WdHNVRzZHMjRTb25yblRMT05naE00eHhBU0ZqM2NWMXc0cjdPQnBxRUpEQ1NlQ1BCeGw1SDBpSkc1VXU5VFY5Tlc3TnVaekRHbGdrOGRLZTJiMzFHaUZyYk9Pc2VXaA?oc=5",
    "content_hash": "aaa3ce11c47b",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -968,7 +1955,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcXhPcjNCYjBIMF9HeTE0ZHpDNUY5RVh3MzVFV3Fmd3BUdXo3RllUUm9vQ0JTak9ncXpwM0N2blVnMWJNbTU5N2Jpc19pMVRvNWlNTEJYX2h0WkVpRUlvWEh5eGtWM3BIUm16bTlCaEJsOU9Xejd1QklJZDNvaEgzTE5RUG1xdUw0WDlCTkxPbTJucDRpQlZ2ZmVPRVJMUXlrLWx1M0stQW1iNHpFX3VkS1R5OHNWVjd5VXJFcVZ0QVB6V25yQ3BJNEFBWWRzX1VaYVBVMkxaaXpkeTV4TkE?oc=5",
    "content_hash": "a33c920637d7",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1014,7 +2001,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcXBBckhfbzlyVUJIXzk4WFlPWTR3cklmT2FpRG8weXA4a05uN20teXdSbmE0YjNtTzFhRjZGUWh6UXVHb0t4Rk5yc0xCWlpqNzRkSHQ5eEVjVDN2dWdBZXViTWJCVlhFTkF0OUFJczhtRXZnb0NNWmg3U3RVcHlad3gtMF9mbEdiNDVYalI4dW94NlVlejhrLTM0MGQ0OVRlWjIxSmFFcXZkZGhCdUZmTzRIdkUyRm9ZNzhMV1pWMUxZSUVlQ3RxdHI2Mk9KbU9tdktIN1B30gHWAUFVX3lxTE1xcEFySF9vOXJVQkhfOThYWU9ZNHdySWZPYWlEbzB5cDhrTm43bS15d1JuYTRiM21PMWFGNkZRaHpRdUdvS3hGTnJzTEJaWmo3NGRIdDl4RWNUM3Z1Z0FldWJNYkJWWEVOQXQ5QUlzOG1FdmdvQ01aaDdTdFVweVp3eC0wX2ZsR2I0NVhqUjh1b3g2VWV6OGstMzQwZDQ5VGVaMjFKYUVxdmRkaEJ1RmZPNEh2RTJGb1k3OExXWlYxTFlJRWVDdHF0cjYyT0ptT212S0g3UHc?oc=5",
    "content_hash": "4d8b513d11cc",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1060,7 +2047,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX0paN1VZLWIxVlktNnpjc0dKNW1wRUwyUUVuZlc4aEU2ZGljMUw2MUtQVXpFUy1vNzhCVmNFS2xBdDdPSTFWdmVXN1lSU3JlZXUtczFEWFc2YmhTcGl4anZqYS1yQ2JZOFJkTXY5b3JaSnVIWnp2cWZNNV80MFNpQlpuRUJ4Rmg1b0Y3YU9xTGFnZGNHWC11RFdnM1NoQXYyZTU4WmNMdUU4TTZxNklvTXBrWWY?oc=5",
    "content_hash": "58e8cc64e349",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1106,7 +2093,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeUNLblg0WWpNbHRpYmU0ZkpqMGZRYUYtZXN6UC15M3VabGUyZVRZOV9lUjQ4V2k2enVLbFozd3V1djdiVFctMk5xR2lEQmNfTE43b0ZCZGVCVzNUbHB6M3N1TU5uMFhES2dhck1Va2hlM29tLUJiN242UFcxMFoxcHhQVVZfSWIzRUxCUkxFSkJaSGFhZlNKS0VxMmEyN29pNENF?oc=5",
    "content_hash": "0f7692863e85",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1153,7 +2140,7 @@
    "canonical_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
    "content_hash": "68d6729a77c6",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1202,7 +2189,7 @@
    "canonical_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs",
    "content_hash": "430f8f82b1e6",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1384,7 +2371,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjNnVGNjSW51dVh2elhuT2xmWDhCNXpTUkQxWEJWUzZLbi1LN2t2M3Z3eW1SNFZDZmhKZXV0OVZVYXpoYy14MUhEbE12TUNLdUlrSGdfRnNtbHlSZFNEbVhWRS1nSC0wd3hQblh4OGJ4dVFLdXVMb3h1OENweHdtdkh2bTZXdy1OeVE?oc=5",
    "content_hash": "f7e61638decd",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1430,7 +2417,55 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4teEd3RmVEN2hHei1SWHllVXNOb0tOWHM3Y0ZvM2ttODBEZF9VU3Q5ZHBZdThzNlRISjZ0MTJSMTd2eFg2TmNpOWprbm9Ca3B1SzZ4eUV3?oc=5",
    "content_hash": "9d8e85f63bd3",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Rodobens conquista premiações regional e nacional da Confraria Sompo após alta de 42,04% na produção - Gazeta da Semana",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTGVyV2RPU0VfVkRId1gtN3ItZkdHZV95clVMZHNZMzBfbDEyaF9IWmZHb0ZFY0dwVHJuQV93NFRhUGx3Si0xMl94cnh2dUtYV3BQOGJRMGM0dmdOc0dNb0xvc2RIRWRfRWVPRVlhUl95a2RuR3o5cXpfcVFNeWxCR3NueGlNVkFSVlEybVpXSDNYc2F2d1pmTS1tMVRmOFJtNFVCTEJPeFNuYndETXNyQnAzSzRJQ2ZPYlZGYjZpSHlxYVJiLWlYTXZvLUphT3V5Uk9hUVlvTzdIQ2JLTkRiTG13?oc=5",
+   "published": "2026-12-04T20:59:11Z",
+   "published_confirmed": true,
+   "source_id": "gnews-clientes",
+   "source_name": "Google Notícias — Carteira de clientes",
+   "source_authority": "journalistic",
+   "source_category": "clientes",
+   "collected_at": "2026-12-06T22:14:32Z",
+   "publisher": "Gazeta da Semana",
+   "client_hint": "RODOBENS",
+   "per_client_source": true,
+   "clients": [
+    "RODOBENS"
+   ],
+   "clients_unconfirmed": [],
+   "categories": [
+    "clientes"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [
+    "Prazo ou cronograma"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 42,
+    "level": "Média",
+    "justification": "Pontuação automática 42/100 (fonte 15, recência 12, cliente 15)."
+   },
+   "action_level": "Apenas acompanhamento",
+   "action_ai": "Acompanhar e considerar no planejamento.",
+   "impact_ai": "Natureza provável: Prazo ou cronograma. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "ef1d2536c52c8e57",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTGVyV2RPU0VfVkRId1gtN3ItZkdHZV95clVMZHNZMzBfbDEyaF9IWmZHb0ZFY0dwVHJuQV93NFRhUGx3Si0xMl94cnh2dUtYV3BQOGJRMGM0dmdOc0dNb0xvc2RIRWRfRWVPRVlhUl95a2RuR3o5cXpfcVFNeWxCR3NueGlNVkFSVlEybVpXSDNYc2F2d1pmTS1tMVRmOFJtNFVCTEJPeFNuYndETXNyQnAzSzRJQ2ZPYlZGYjZpSHlxYVJiLWlYTXZvLUphT3V5Uk9hUVlvTzdIQ2JLTkRiTG13?oc=5",
+   "content_hash": "1944eb07e50a",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1478,7 +2513,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObjFCT1dVaW1UcWMwWG1oZWFCZ1NncVg2N3RnUGNZUVZQNklpc1RzX3A2NkNPbG9KbVpKTGZQNjV6cXBCTV90U3JsRnNvcDZsZUdwSEdWUExGTmpFTEV3TTd0YlZnSUJxUGQ5TEFrVEFSY3c0VUg3T0NlOHlReFBuMUR1Vk9FUDB1c1ktZkZ2QTVveVRhOEg2SGwzV0g0QUhPNm1jV3RYbU9YbmdIVzNFM1VsZU1oRUhhODU0by1rSmx6ZzN6dlZkdFd2NjFkQkF5MUNOYXN2S3NoZ3kzQUJJ?oc=5",
    "content_hash": "c5b62666b047",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1527,7 +2562,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMzVwZnpwT1F1VFRPOU94VFUxR0laR2ZWSlc4VFFvV1VITDQwcEtaVE9ydHhkeFY1c09oeHhfWTNUdlJDQUYtS3RhTFlNSzI1U21nNkhLRGpTVXpHSkJ0VmlzNEdSQ0I0NVRHSUtYMG95VkhkaFIyYjBKWU9ZcFhDb194NUVaOXdLRElZOUJUYVIzMGRSUjVBUkcwRW4tNjB2bXF2Y2ViUlVnQQ?oc=5",
    "content_hash": "f38dfb146ed5",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1573,7 +2608,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdUNVMzI4SzFtWEpkVUZucDFUTVE5bXVTWkpSVWswbXF4UW5YQW5fb0hWaUc0bGczRnMwRDFGbVRBeXFfZGtRMzE4MGVnWVJYSFN0cnJYemRFZFlYMlBrbVBtQUh6RGhIMVE2SlBTRldQeVNGc1VCVndEVUw3OHV5aHZYVUVINHV1RlZuVjJrdUdXQ1N3NUxEeUJUMnpjVDFhVU9mSFFuZGVNX3Y5ellqWU44dzJORDhpeFB2NHROcjdoQ2NYUHMtUXhXYW9IZGU4dDhTSmdfTWxNYU9odERjNQ?oc=5",
    "content_hash": "d6eb57f4029e",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1621,7 +2656,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WQjFxWEFlc0hRTnRCMmhfUkhTemNUZHZhWGFUNDlZMWZZZ0V0TkswMFM1N2NydFhpdnNHUHphXzI4cVA2TlNPaEpIc1MyWEt2LXV2dG9QMnE?oc=5",
    "content_hash": "c8b4f694b2dd",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1667,7 +2702,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRTJBOTVrSXJoanUtUUNkdk5QSVdNTTJHaEpMUjd5S2k1cTBEU2JDMWZlQ1hIcGJfQlZURmlTel9RY1JDd2dnR0MyOHdLd3lzSFV1Vmo4c21uWnZOTVRTeTBZdUdXNlVtcEpiQmE2Q0drTWU2eGNMMzhaRWN5RWNNNW04Q0Q?oc=5",
    "content_hash": "7133234a19d2",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": "2026-12-05T22:09:14Z",
    "also_in": [],
    "history": [
@@ -1719,7 +2754,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zYmR0azJFZkR2MGYwbmhHUXpVU1FZYVY1U3cxaWx4WXlhNFIyQkxJTHc4Q0NudExjOXNlLXNLWE9NbjJmWUdMWjFqbThqZFNTTjBVRFhBdjhnd19QaGRMYXdtT3lHZ1FqZkpxWUhoMlR4bzMxMWN4QkNOTmsxeW_SAX9BVV95cUxPc2JkdGsyRWZEdjBmMG5oR1F6VVNRWWFWNVN3MWlseFl5YTRSMkJMSUx3OENDbnRMYzlzZS1zS1hPTW4yZllHTFoxam04amRTU04wVURYQXY4Z3dfUGhkTGF3bU95R2dRamZKcVlIaDJUeG8zMTFjeEJDTk5rMXlv?oc=5",
    "content_hash": "7133234a19d2",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1765,7 +2800,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ3pFY09WREladUNfYzl5U2FZYm9UVUwwYnItYVJEYVFBR2IwVlI4S0RBcEdDYnVUc0JfdmItbGFDUkdzcWdpYWNTVUpxZlZMcmNOVFo5Mk1wVzBUcWRHczBFaDJYakZCX25TajVXZ2R6TXFZQXp2bmhhWFoyQmJqTjMyWjVCX29Ic1pxUGtPMHFadzVsV0RGMnNFbW9BMHh5bVdPQkU1VTh0QmdEMU92SzQ5UWN6RXNObXByVFlsRGtuOXVDVmhKNHFHYUJOVlNjcGJvUk04NDNmMHh2R2wwOUxaVQ?oc=5",
    "content_hash": "71a75c3c06b6",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-04T22:18:54Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1857,7 +2892,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORXZpZE9fc0hKOTJMN1E1c2wwQjFzalpIN0RGNmZUM0YwT2d1dG9VOXlSUDIzSTZBQ3pMS2hmU0JJb3M5TW4tTzJqZzd6cnRmTGR2Nk1XOXZ3TG82ajNLOHJMSDFlWjE1S0hUd2wtc2FvM3NreXRtM3VkbWlxMzl2cEkzMi1RUWFNcHZFaS1ia1hKUUNrd3ZlRDZGU1YwU3FZZTFXZlItYnFETEZ2VTZHdlQ1Z0tMTlk4ZXdqckFMNjJoNXprTkhiajR5ZUo5TkhHdWhoZ1FaYWtxU1U?oc=5",
    "content_hash": "6aa20e746ed7",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-04T22:18:54Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1903,7 +2938,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdEZKX3RfUXhPN2RMNHBzOGI5MExsaS1HOU9lUEM1NkljZzY5c3FUbkFhUkhJRkZaMlFxcnVwRGtQS09Pbm1lMnMtNF9Ua052dkZDeVNsdGdWOGQwSVhwMDVnREE2Q2p0T2IwcFVEd2xocEFaUklhOFIzWXBhYW9kRnAtUVJVbmozcms1WjBvelVnSlp6T0dydy1tU3B1UVZyWXExaXo0NjhkbmdIVzVwcGJhWmZ5OUIzTVFDZHhjbkN3R3E2Q25RSDlna2tKX3dpRFBqSGhtdlZPTGJkcjE5dkFQNDdYYkNpbVlndzFHRmo4QkFuLUxERTBRTm8?oc=5",
    "content_hash": "8a14fd7ac3cc",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -1995,7 +3030,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0VHNjJHTUNHZzd4ZHBoMjVMQ0NqcmlJb0kybzVWMUxQdkQ5b1VsM1RSWXRzVGpwU3d5LXFuWE5mdzl5V2k5NWRWNk1LRDhZZTJYeHNQaXNZbjFFTUs2VHZjRm1reUhONXVCekpxVGNSMjlEOVBEQmFibmR3cDVOSUdBYUJDQ2gtYjk0?oc=5",
    "content_hash": "d6d07d0ba7b7",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2043,7 +3078,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV3BfRnloandSZkliVDZyZnRXLUVtbkFkM2VJUVloMWlJbDNtMUFlUkI4OXZUcml1RVdGV3g2X21vOUpXYlp2bVRzRHdEZEdPMkUyVHpTbW1vWFMxdjNTS3BHeUstZkF1WkZwRVV3MGstaEdZUS1ZSktORmZSVU9fNVZLNnBZYXJ3MlhIWlhmZEJhQTdrM0FkZ0s4dm56QXR3YlM0M2dGTEVSMHNxTVlKUHFqcEtLWGlWeDdlRXFTcHMxclhqUWJIcFBn?oc=5",
    "content_hash": "a6a5610fd5c9",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2089,7 +3124,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakxZQk8teVVBTjhJUXJpRXgtdEpsajhfemZNNEpTRWFkN0UydEJBVFJuWm9GN0VuMnR1Z3I4c0VZWWtzSmNndjVTSkhQMDdxREpBU1pOVG1jZDc2dHkybW1uaDBRQnQ0bGItZDlsZGtwQldUY1JLaWJveVVRUFBDLUFkVk5JSGxFQy02UUxJc2U3N1ozU1BtNzlrUHQ?oc=5",
    "content_hash": "80e634f2f583",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2221,7 +3256,49 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVM5NWJWR1RobGIteEJiRzhfNjZYaUVfWmV1ZGlzM1JUanIyNHVBSFdkenlNaE1xbHpESjNjZEFPbHBOQnZCRG5JcHhQTTh1RnVjZWRVZ0ZiNHcxRHE4SHU5QUVrNThoV3RTNlJSZ2VLLUUzRENBbDVHOVVxUURYdEV1WlJpT21qOExsb0FfSXlWdHlYblZxRVV6ZzROVUcwMUlQZVAxMUpHOENrdlE?oc=5",
    "content_hash": "32dd9ad1f7cb",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Confira as novas notas técnicas sobre os documentos fiscais eletrônicos - Setcesp",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1hOTTVmR3g4bHZmTEpVSzZsa0tIZzdIeE5NREh3VnpWclUxaUVWWmRmR3d0ZFV5VFhtQ0g4Z1ZFODc2Ui1KVGFteWVYM2M3QWJVVV9KTEV3eTJSQ0NDdHp3TllNQTg1R2V4eVM3ZG5hMW1KT1FkTmxZTW1zTVU4aUQ1TW5UaWlvUWpnTXoxckt2djhJc0ZMZ2JsX0JvVVZqSmRRZmdCUWUteVJXdTRfUmtvSVBJUQ?oc=5",
+   "published": "2026-12-04T16:24:00Z",
+   "published_confirmed": true,
+   "source_id": "gnews-sap-reforma",
+   "source_name": "Google Notícias — SAP e Reforma Tributária",
+   "source_authority": "journalistic",
+   "source_category": "reforma_tributaria",
+   "collected_at": "2026-12-06T22:13:15Z",
+   "publisher": "Setcesp",
+   "clients": [],
+   "clients_unconfirmed": [],
+   "categories": [
+    "reforma_tributaria"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 27,
+    "level": "Informativa",
+    "justification": "Pontuação automática 27/100 (fonte 15, recência 12)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": "Análise ou interpretação de terceiros",
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "b98286c4b9226477",
+   "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1hOTTVmR3g4bHZmTEpVSzZsa0tIZzdIeE5NREh3VnpWclUxaUVWWmRmR3d0ZFV5VFhtQ0g4Z1ZFODc2Ui1KVGFteWVYM2M3QWJVVV9KTEV3eTJSQ0NDdHp3TllNQTg1R2V4eVM3ZG5hMW1KT1FkTmxZTW1zTVU4aUQ1TW5UaWlvUWpnTXoxckt2djhJc0ZMZ2JsX0JvVVZqSmRRZmdCUWUteVJXdTRfUmtvSVBJUQ?oc=5",
+   "content_hash": "c00663d7b125",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2267,7 +3344,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR0ptVnJlMm9oeVdCVnVXMWZDS2hOMXJlN3JqR1M2b3pVcG1Zb2otQTYxMk1qOFJzVEM5T2JRR0ZzZnZnaGlNY19xNnZZeVpOWXZkOFpQTjNlZVdpR2k0aF9nOFdXRnplUk9zZ2g2RUhBc3lmTXFjN1VtMnpQVEVyZDhXTV9saXItNUxwY1BrZzY5dExobnNvbExwNVJ5X3QtRWtwcExGbnhMdlU1RFpUVjhCZldjbkU?oc=5",
    "content_hash": "12fbeabeeac2",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2313,7 +3390,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdTRZNjJ3aVVJbnN0eW1mMmYzN2c0Ni1UZlI5UFZEZmZSQm5nZ2dhdXAxYWsySWV2WE13S2QxVDBsd1prT3hqamJKazVsM0p6a1NwUXptUFFoaGZ3THpuZnlJNDFSN2R2NFc2T1NEaGlfR3JNWlZUS2I5cXZTQjVsbENBMV9MRVFUenlRaXp4akZLWGF6QmJ3RHZHSmoxOWFJRGxCa2V6MTg?oc=5",
    "content_hash": "8a9572bd7beb",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2357,7 +3434,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYXotcGp3WE0zYlVjeHcwSl9iVTNQX0VvOEZJTXZyOEVfcHU4cjhzTVd0aFJuX2w3OTFqM2UxZnhRZ0hNTUtscU1CdHYwR2QwZUVVcVlILWlPbndrOUYzMjVWY0dEQnh0MjM0QUlaWE12QUM4NzlwaDJ2TVZkUlMtQ1hLcU9OZGM?oc=5",
    "content_hash": "86f5184b1554",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2403,7 +3480,51 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzMzLTMxTko4TGM1eDczNlY4VllkRndudHY2MTdzWXdncUV5d3JhQV9jZ0YwQW92NXpxcXRKT0xRZnA0djBmaXBMbkV3NHNHUVhlQlQyLUk0R1FLZE04bDRWNEpIMnpFaF9xVGUxTTZpR1pSU0FGSFVqSjNzRjhJenRCNDlsSGxCb1ZRRWlaeE9TTFFXNWpTZ05yRUVKdEoxSXhfZkNrQTE5TXVUOG1fS292a2g?oc=5",
    "content_hash": "649b9cb3191b",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "delaware Brasil anuncia Hub de Inovação e acelera a entrega de projetos com IA - Inforchannel",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc0VOMlZaVGJVTmdlMlJSbzRIcEV0UkNrdFY0OHVfR3BHbTM1a0JfM2VWMmhjZWJUZTF3bXBfZGFPX0tJS2tWQUh2UnNId19tNGZGSjI4cDlfTjd2T0hJS2FvN2xLUUpXWGdqTHVxSlpKQ2ZUUHlSSGhkSXE2amROdmh4Z3FyZHByOFllbWV0SGtsZ2psSEt1NjdLUzJSNE5iTmhjak03ZDVsRm5nZ2NHaGpsTzdUNjRWWkE?oc=5",
+   "published": "2026-12-04T13:11:53Z",
+   "published_confirmed": true,
+   "source_id": "gnews-sap-mundo",
+   "source_name": "Google Notícias — Mundo SAP",
+   "source_authority": "journalistic",
+   "source_category": "sap",
+   "collected_at": "2026-12-06T22:13:18Z",
+   "publisher": "Inforchannel",
+   "clients": [],
+   "clients_unconfirmed": [],
+   "categories": [
+    "sap"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [
+    "Notícia corporativa"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 27,
+    "level": "Informativa",
+    "justification": "Pontuação automática 27/100 (fonte 15, recência 12)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Natureza provável: Notícia corporativa. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "df1ba847a7d8955d",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc0VOMlZaVGJVTmdlMlJSbzRIcEV0UkNrdFY0OHVfR3BHbTM1a0JfM2VWMmhjZWJUZTF3bXBfZGFPX0tJS2tWQUh2UnNId19tNGZGSjI4cDlfTjd2T0hJS2FvN2xLUUpXWGdqTHVxSlpKQ2ZUUHlSSGhkSXE2amROdmh4Z3FyZHByOFllbWV0SGtsZ2psSEt1NjdLUzJSNE5iTmhjak03ZDVsRm5nZ2NHaGpsTzdUNjRWWkE?oc=5",
+   "content_hash": "031cea8a1542",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2495,7 +3616,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSnVtOUR6QnRDc0tyUzdFZk10WFJoSFREQnlHc1EySVdFeXpDdWJqRWEzRFhaR3NDa1pwOFlMb3U3SjN5M0ZJR2stNEZ1R05tX2xLbHFTLXc4STJaXzZnaVk3VUMzTkdMYzFxeUliMUdwQlhiNnFFZEI0enMwa2E5bmZKdnJIZFlfQ045MmFQRVFJYTJyTkVQVFk3aVhYQjJ2ODdmX3NGcGlQN0EyenU1TnM3Z1c3enVYTU9Xckt4aGEtSi1nU2pSZ3Z4Qk1rbjlYZkJqRVlJR0lZdEJJNy0zcGlVRnV5b0NkU3VB?oc=5",
    "content_hash": "b4ea52d2860c",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2631,7 +3752,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRXUyS2toNjFINWtXVmxCTkphTHJHdl85Nnl3ZDh2R19GV085OWZESjVvNkRXWE9XVVdLOEN0am1KY1U4SVdTYlRjSGs0WnA2YS0xWjZMbFBZcmdLTmdraWhQYzUtN3VNcVVzUnZvdjEwVTNqd3BSbDNDMTJKbW5rdW1vNkZQajA3TDR2c3NKbnZJT3I5SjhnRmN2cWVYVGRZZ1UyMXJVbjFGWldiVExzbDZwa1V0NFFPUmVPUF9Jbk05RnJSeWc?oc=5",
    "content_hash": "70d38b0bcf90",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2675,7 +3796,7 @@
    "canonical_url": "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp",
    "content_hash": "05bdee27f3bf",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2721,7 +3842,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNc3c0b3R5VEhwd0VpWUZPaXktQlQxSWQ1a2lxZ21WSmN6OEtZUFh5M0ZsTW43c0ZOVWpjWTlkM3VVcmJfRzZlVzdLRDVHZWQ5dDN2QUVCQ21NWUZxVlpEVm52Y2wwcUs2dGJjeVVqMGVRZHI4Rnh1eTN2MmctbDN3ZDlzRy0wQ3V4ZVVhcjFxZDNvcEJpUFpiZTZ5MnJaYnkweFRhZ29XQ1o3RDVkOVlVQlZ1YjN2ajNRTXBYMFRnNUpJbDBCTndXQXM3c05venRadTNNMkIwaGJ0YmppNzE3UGdnQUZOVS1YNGFTUFRPRU9WdThjSWU5dmtSSlpCQnVESE1xTDJEQ0fSAZcCQVVfeXFMTjRaMlVjVVEyc2E5cnMyWHVmSjM0WUZVRGdjQTJYRlJJTkh1Q3pkWEF3WjMwVUd5SFNXdnBTNEVmQ3d0UEpKSTRkbzJLRDVfcG9JNm0ybWpWSHBvcVgySU5hQktOb3h2RFdUdzRQcUZaaXBXR0FsMDkxZlBucVRXMWU3SlE2OHRfOTM4Y3dNcTlEREE0cDlYRktjcDhRSHE4bmFTTDhDemRrX0tOcFpKSHJITjhZd3F5SDEtTXdEUG9TVDZ2MUNMNnFJekpVczU3RGg2NnMzeE9YNWNPampWTi1IU1NpeW9TeFlfUVFfZmg2QkdBdzZWWk5uNm1tSGdpb3Rqc3hNR2otTHBMZmNKbTRxX2FOOHow?oc=5",
    "content_hash": "980a80bc6d7b",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2768,7 +3889,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOUtQX0x4MEpCRHItRGJxVTd6ZWxRYW4tYVROVV9MaDFJNmRtNDFGZDR6QldlSXFqZTdjN3BmMFF6OEFuMHNRVGVHZXVLb2dJRFQwTV9mSTIwcDFocVJuSDRKTHVKUXNuTDQ2ZmdRNE9NVUZINnZLWkxHaXhKaTdtZGFNUkMzeXl1?oc=5",
    "content_hash": "7a31c03a483e",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2814,7 +3935,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNWXIxX1RYNXBiQzVXUnA1clV5MUZFX0dyeGVYWjQ2Y2U4MlQtT3NVdDkyNnBfS0UyZUtIQ2NKYUYxcXJTWjlCeGV6QXdvNUF4UkJFNjRvQTVPZE9lMjNTaVFJdEV1TXd6TU1qVS1LelZOTEpJUE9FSGRZd18?oc=5",
    "content_hash": "0a5a9d5560e9",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2868,6 +3989,95 @@
    "history": []
   },
   {
+   "title": "Portugal pode captar €26 mil milhões em investimento em data centers - Silicon Portugal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2dvU2J5RkVLTC1sS0Y1bEpWcV9lV3VwdEt5VU11b3cxcGF5eDdBVXhwOE5HLWJjWGRXVDl1cGlNUFcyN0N2eEo3TkNCQWtEQTBDS0NnVjBxNnIwbHJ2bV9DNVJGbXhEVm9sRjdVeGdDTnRkMjJYT0tvTm56d2g5V3RUbGRCZVVnZUEtVlMwdTF1MFdHYVBEWjVMY3ZHOWR3OWQzMWVB0gGrAUFVX3lxTE05N0NNVnNTZEUzZTJPRjZmbmpJSUt1RG9JRWxJOFo1OFE5Q3pPelhMOUxQZXMxeXNTVGFMWXM4SHpoZ1RqZkludHhOcHpFSkhzVWh0X2lZRTloZ1Q4UGdEVUlGcVFSd3hVaWRsdU9oQTA3QlBVT0R2dWx2dEZqUkx3UkppV0Jhd0lLbWhYb3QzbGR4QWRNdE53bHJDYjRCSFh3TXAyT0VKYnRpQQ?oc=5",
+   "published": "2026-12-04T08:57:17Z",
+   "published_confirmed": true,
+   "source_id": "gnews-sap-mundo",
+   "source_name": "Google Notícias — Mundo SAP",
+   "source_authority": "journalistic",
+   "source_category": "sap",
+   "collected_at": "2026-12-06T22:13:18Z",
+   "publisher": "Silicon Portugal",
+   "clients": [],
+   "clients_unconfirmed": [],
+   "categories": [
+    "mercado",
+    "sap"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [
+    "Oportunidade de negócio"
+   ],
+   "deadlines": [],
+   "relevance": {
+    "score": 27,
+    "level": "Informativa",
+    "justification": "Pontuação automática 27/100 (fonte 15, recência 12)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Natureza provável: Oportunidade de negócio. O impacto real depende da versão, do ambiente e do escopo de cada projeto.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": null,
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "dd9964932d30b9f1",
+   "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2dvU2J5RkVLTC1sS0Y1bEpWcV9lV3VwdEt5VU11b3cxcGF5eDdBVXhwOE5HLWJjWGRXVDl1cGlNUFcyN0N2eEo3TkNCQWtEQTBDS0NnVjBxNnIwbHJ2bV9DNVJGbXhEVm9sRjdVeGdDTnRkMjJYT0tvTm56d2g5V3RUbGRCZVVnZUEtVlMwdTF1MFdHYVBEWjVMY3ZHOWR3OWQzMWVB0gGrAUFVX3lxTE05N0NNVnNTZEUzZTJPRjZmbmpJSUt1RG9JRWxJOFo1OFE5Q3pPelhMOUxQZXMxeXNTVGFMWXM4SHpoZ1RqZkludHhOcHpFSkhzVWh0X2lZRTloZ1Q4UGdEVUlGcVFSd3hVaWRsdU9oQTA3QlBVT0R2dWx2dEZqUkx3UkppV0Jhd0lLbWhYb3QzbGR4QWRNdE53bHJDYjRCSFh3TXAyT0VKYnRpQQ?oc=5",
+   "content_hash": "bf212ab20ecb",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "A reforma tributária na conta de luz - JOTA Info",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjZJazRPUGJ1dmV2Z2RsckpyNHprSVhiUWkwN01GQ2pKWmM0Wm9iXy1NZ3pSYnNHZ3NwMURMeGJIMC1Gcm1hSEdUZE92S21xaC1ubjlqSHViSHFTNm5pOXdjb0NYRTBkOTZxRC1Venp4cmJjdjlhNHM1MW9PM19nMlVaZWgtLUd3ZjBTZg?oc=5",
+   "published": "2026-12-04T08:00:24Z",
+   "published_confirmed": true,
+   "source_id": "gnews-sap-reforma",
+   "source_name": "Google Notícias — SAP e Reforma Tributária",
+   "source_authority": "journalistic",
+   "source_category": "reforma_tributaria",
+   "collected_at": "2026-12-06T22:13:15Z",
+   "publisher": "JOTA Info",
+   "clients": [],
+   "clients_unconfirmed": [],
+   "categories": [
+    "reforma_tributaria"
+   ],
+   "tags": [
+    "reforma tributária"
+   ],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 32,
+    "level": "Informativa",
+    "justification": "Pontuação automática 32/100 (fonte 15, recência 12, tema 5)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": "Análise ou interpretação de terceiros",
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "2fb7a7e43a9904b4",
+   "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjZJazRPUGJ1dmV2Z2RsckpyNHprSVhiUWkwN01GQ2pKWmM0Wm9iXy1NZ3pSYnNHZ3NwMURMeGJIMC1Gcm1hSEdUZE92S21xaC1ubjlqSHViSHFTNm5pOXdjb0NYRTBkOTZxRC1Venp4cmJjdjlhNHM1MW9PM19nMlVaZWgtLUd3ZjBTZg?oc=5",
+   "content_hash": "d17275f73f32",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
    "title": "Servidores de Santa Vitória cobram salários atrasados - Tudo em Dia",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10WHgzSlB6aXFjSzF2c2hnVFlEdGRMWE9NQ1l4LTlhQVJUT0pOd3VXcVozaHVMSGNpSHJoUWFrbnRDS3A0NldoXzAxRVBrbGtKYWZqSlEtd0tDZXNjcmRLUzVqTFB1TzJ2MDRFRFNUZlYwbVVpM3Y4Vw?oc=5",
@@ -2908,7 +4118,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10WHgzSlB6aXFjSzF2c2hnVFlEdGRMWE9NQ1l4LTlhQVJUT0pOd3VXcVozaHVMSGNpSHJoUWFrbnRDS3A0NldoXzAxRVBrbGtKYWZqSlEtd0tDZXNjcmRLUzVqTFB1TzJ2MDRFRFNUZlYwbVVpM3Y4Vw?oc=5",
    "content_hash": "b970831217a0",
    "first_seen": "2026-12-05T22:09:14Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -2954,7 +4164,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2NuRnYzX3hvM2NVM0FyV01yQ2E3a2NJNGVDRmhQa0VlUGZabnNtVkxUZUJmNVNkeVJoUWE0US1MalIwZUlZckxES1o1Z09TeXpGVlZ2UEFfWWRscklfSUlxSTN0S0NTeW05YmNmX1oxOUgxMFM2SDV2T09RVlV1VVV1c1lYMFp5cEQxQnR6U2s0WDBxamZWWHBzcXRBazhTMUtRZ254TWZneTRMS2JQQXY4eEJBZUdj?oc=5",
    "content_hash": "a9136bc84dc1",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -3000,7 +4210,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWk0zYjlyVkVHeUpfaGRPb3Z6RHBzMldpVy1haHhRdDZoY0lZV3NpdmI5b1VCY3Q3cTlpQjNyV0lHemlyalF5cnZZQ2hsdlVaaGlnX3N2bk9keXI4OXhaQ0EzeXhKcm9WQkEydXEtdHJHOWhqN2ZGQUQ1cEtPZzZBRk01MHE3WnZZYWpsd3FQQnJMc1pwaTQwemFCUnZPVVhhWm1mS2dEZVc?oc=5",
    "content_hash": "dd798bd8f36f",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -3046,7 +4256,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM212MllSVlM3WS1JcktuckZIcFNNTUlRMDJxYUtRb2hUTDNUVTNyQ25kdEc3UEw3aElHbjM3LTJMdTdFYUJuTDJLY25YUmtlV3pFaXpROXdFSV9jajJaalRlTkhncloxWkRZU21oQXZFVnpkZmwySTlXLUlOSGpYZkhzN3h0aUc0dDBMOUNMeGxKc252dEpfQU9hNkhtNlhseFByeHFObU9pNTY3WUhLcjhnaXJOdw?oc=5",
    "content_hash": "f3db5a3b3d24",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -3092,7 +4302,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVJjMHc2UFNDR0w4QXpqMWdUOVJMY291Wnk5UEJtWHFqYlpIY0Yyalh3X3Y3TThJeHZXZmx1NjZleWNlYUZyQ0k1TDUwTUIxbXUtV05NU3doYTYwUXY3NkZZUmNDblZobEc1aGl4cjNfMEpZZF9DeXZ0YXd0dTNfNlRfLTcwdmlUQ0xCZ2F6U05ydGIweVgxX2tjYm4yOHV4LWNoQ29ZMGtJdURxZ0VQaG16N3M?oc=5",
    "content_hash": "43ba18903b93",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -3138,7 +4348,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZaXBMb05GMVM0NHB2bks0SEw1VkFoVGs2THotT0JyRmNSNFlySVpOSU9nY2RreXpiUE9uTGVCS05VQjNMdElDUVFFRTRNcDg2UVFGZ211VHpsS2s1cmo2WmtncmFuRmdCYmh0aFM2X1ZNTUV2b1VUY2FQQWJtQzg?oc=5",
    "content_hash": "746f00ae88bb",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -3189,7 +4399,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNalJuMi0ybV9oQlNrWWdqV3FqUjhpRURTQUNtZnpUQTRBM21yZHV4RFQ2elhJd25GY0VkdTU2bmtKU1R6OFhodXUtTVozVjJrLVREYUNLOHFnYmRQMzRfSG1wRnlsQTlHZ29EcFpRaUEzQUFpREZfbGE4TGV6a0xCX2dORjBBRldaTEdsby1VeVBpeWoxZXJXMHQ0cEpsaWxEa0txcFVhdUY5SHFyb1NQbDVreUtmTGJNeE9aU05CQmhlN05KS2tFMWJzOWM4TDZpYVRR?oc=5",
    "content_hash": "f64871552dc4",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-04T22:18:54Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -3235,7 +4445,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQkVHbU1BWjVBMFlROFozekpXWk1idDM1ZThDOGE1MllyeEpjMHJZejg2aVZFcV9FZlAtbGwtZy1Kby1CYnlUZWhheW83LTFOMy1QMTFKcVJwZFdleFM2YUVEa0d1dkhrSVd2b2tvYmVQUGU3aUVZUzh0TWdjcVkxblI1MlZ1NkhfclJvR21KVDg4TWM?oc=5",
    "content_hash": "4b68d5f92974",
    "first_seen": "2026-12-04T22:18:54Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -3282,6 +4492,48 @@
    "content_hash": "0820e9e8c70b",
    "first_seen": "2026-12-04T22:18:54Z",
    "last_seen": "2026-12-04T22:18:54Z",
+   "updated_at": null,
+   "also_in": [],
+   "history": []
+  },
+  {
+   "title": "Recebíveis imobiliários na transição tributária para 2027 - Consultor Jurídico",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDNqZWY2enpkcU02Ujh0ZWJFdy0zMG9pVE00YVBpSHFjRThtcFBYX0xZOHBrTlRUVldfOUVBdm0xQ2owVERGOXB1VFEzeUJxalJ3LVFtcHpUanc2aEFxTEZzRnNHVkNMb25fREl3Y19iLWxiS0RLWTJEYy1laW1xSUVybElFdlh3WUgweXRNOVZOTFUzR2NR?oc=5",
+   "published": "2026-12-03T22:17:29Z",
+   "published_confirmed": true,
+   "source_id": "gnews-sap-reforma",
+   "source_name": "Google Notícias — SAP e Reforma Tributária",
+   "source_authority": "journalistic",
+   "source_category": "reforma_tributaria",
+   "collected_at": "2026-12-06T22:13:15Z",
+   "publisher": "Consultor Jurídico",
+   "clients": [],
+   "clients_unconfirmed": [],
+   "categories": [
+    "reforma_tributaria"
+   ],
+   "tags": [],
+   "sap_modules": [],
+   "nature": [],
+   "deadlines": [],
+   "relevance": {
+    "score": 27,
+    "level": "Informativa",
+    "justification": "Pontuação automática 27/100 (fonte 15, recência 12)."
+   },
+   "action_level": "Informativo",
+   "action_ai": "Informativo; sem ação aparente no momento.",
+   "impact_ai": "Evidências insuficientes para estimar impacto nos projetos.",
+   "content_kind": "Notícia jornalística",
+   "rt_status": "Análise ou interpretação de terceiros",
+   "confidence": "Média",
+   "analysis_origin": "Análise gerada automaticamente por regras; não é determinação da fonte.",
+   "id": "c27d79f4f0606c85",
+   "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDNqZWY2enpkcU02Ujh0ZWJFdy0zMG9pVE00YVBpSHFjRThtcFBYX0xZOHBrTlRUVldfOUVBdm0xQ2owVERGOXB1VFEzeUJxalJ3LVFtcHpUanc2aEFxTEZzRnNHVkNMb25fREl3Y19iLWxiS0RLWTJEYy1laW1xSUVybElFdlh3WUgweXRNOVZOTFUzR2NR?oc=5",
+   "content_hash": "3bcddec38e94",
+   "first_seen": "2026-12-06T22:14:39Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -3975,7 +5227,7 @@
    "canonical_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
    "content_hash": "d9baf5cfe7d6",
    "first_seen": "2026-12-03T17:02:27Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -4668,7 +5920,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMW5Ub0hMR3c3OHFJYnBwaE4wdG5xYVdNVDJndngwam1pZVJZdnE5TE1ic00zdGNhWk1kekkyYjJKT0Z5Q1hlMDlfMWluOWJRa2JKTUw4MGhMWjhqb2RkNUFiREJDTTZUZlphMHcxYnRDU3ZLWXJGLVRhME9fLWpFY29mWWppQktKaXZid2RZTnFjNlEwS2NvajBFR1VrMGh5WmQxWmphUy05ZDFNeW5RNlNxUWRkMXZ5eV9v0gHAAUFVX3lxTE01X2tqWGdLQW1RdnVpVHhMT3hNdFhXNXdwXzZCZUtyVENzaTBlVUZrU0xDTmVQYldtOTBUX0ViSWJ0NGtrenpGMHNrWFQzWWtBbVdHNVJDdlJza3phWFktbDBBeVJVVUg1aXNxUVZfbjRGRmJZa3JwYXJCNHYwV2ljVWlsQmlaYWNsVkdGVWNmR3dpWEh3T3RMemVSNUZTMFFqVnpEdmowX0I1eVBoejUxckdPdnhFMFNRNGE1SS10ZA?oc=5",
    "content_hash": "5323c3ebe2d1",
    "first_seen": "2026-12-03T17:02:27Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [
     {
@@ -5032,7 +6284,7 @@
    "canonical_url": "https://news.sap.com/2026/12/cop31-after-antalya-economy-leads",
    "content_hash": "24bf69e7e657",
    "first_seen": "2026-12-03T17:02:27Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -5347,7 +6599,7 @@
    "canonical_url": "https://news.sap.com/2026/12/sap-holiday-shopping-season-2026",
    "content_hash": "abf6a84efdd7",
    "first_seen": "2026-12-03T17:02:27Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -6464,7 +7716,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMF94U08waG1KZHJnUVc2RDBCVnlRZ2Rsa1dMc3kzNnlDMm52Qm0zTXNWR09DR0pzWXJqUkM2TFk0bm1FQUZlUHFfLUw4UUdDU0R0amEwWE44REVuUzB4aFBSanJZTFpKanJZQWdqMG9DdEhuR2tIUlRtbzJGMGVvTlhMYXZ4dDZ3T1E5LURkUG83ek1ZRmJ4b3hWSnpIZw?oc=5",
    "content_hash": "5538c6c6a07a",
    "first_seen": "2026-12-03T17:02:27Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -7869,7 +9121,7 @@
    "canonical_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
    "content_hash": "9b1fed719ca6",
    "first_seen": "2026-12-02T12:50:45Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -7915,7 +9167,7 @@
    "canonical_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
    "content_hash": "543eb59ddca5",
    "first_seen": "2026-12-02T12:50:45Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -8414,7 +9666,7 @@
    "canonical_url": "https://news.sap.com/2026/12/assistance-dogs-sap-workplace-colleagues-on-four-paws",
    "content_hash": "5107a8cc8436",
    "first_seen": "2026-12-02T12:50:45Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -10869,7 +12121,7 @@
    "canonical_url": "https://news.sap.com/2026/12/systems-mission-usda-takes-on-generational-challenge",
    "content_hash": "3140a71045b1",
    "first_seen": "2026-12-02T12:50:45Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -13920,7 +15172,7 @@
    "canonical_url": "https://news.sap.com/2026/11/sap-store-private-offers-sct-software",
    "content_hash": "e7fb9236b105",
    "first_seen": "2026-12-01T05:24:47Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -14423,7 +15675,7 @@
    "canonical_url": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth",
    "content_hash": "599b36b80a52",
    "first_seen": "2026-12-01T05:24:47Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -18133,7 +19385,7 @@
    "canonical_url": "https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants",
    "content_hash": "35ebeecafee8",
    "first_seen": "2026-11-27T23:10:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -18265,7 +19517,7 @@
    "canonical_url": "https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai",
    "content_hash": "e58362ade496",
    "first_seen": "2026-11-27T23:10:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -18818,7 +20070,7 @@
    "canonical_url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-realiza-live-sobre-o-novo-pgdas-no-contexto-da-reforma-tributaria",
    "content_hash": "b38256c97467",
    "first_seen": "2026-11-26T23:33:32Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -20503,7 +21755,7 @@
    "canonical_url": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes",
    "content_hash": "a42b8e92022e",
    "first_seen": "2026-11-26T23:33:32Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -23482,7 +24734,7 @@
    "canonical_url": "https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda",
    "content_hash": "11401b998ad0",
    "first_seen": "2026-11-25T23:30:02Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -25587,7 +26839,7 @@
    "canonical_url": "https://news.sap.com/2026/11/how-atlas-copco-group-makes-skills-visible-throughout-organization",
    "content_hash": "09ce68c2b2aa",
    "first_seen": "2026-11-24T23:46:33Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -25813,7 +27065,7 @@
    "canonical_url": "https://news.sap.com/2026/11/less-code-more-context-how-ai-is-reshaping-developer-role",
    "content_hash": "83988b62ebe9",
    "first_seen": "2026-11-24T23:46:33Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -28283,7 +29535,7 @@
    "canonical_url": "https://news.sap.com/2026/11/how-sap-store-certification-turns-into-customer-trust-for-vertex",
    "content_hash": "18e81b465365",
    "first_seen": "2026-11-24T02:02:40Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -28557,7 +29809,7 @@
    "canonical_url": "https://news.sap.com/2026/11/interview-sindhu-gangadharan-sap-labs-india",
    "content_hash": "06b1ea065841",
    "first_seen": "2026-11-24T02:02:40Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": "2026-11-24T23:46:33Z",
    "also_in": [],
    "history": [
@@ -30637,7 +31889,7 @@
    "canonical_url": "https://news.sap.com/2026/11/how-sap-microsoft-innovate-deliver-ai-value-enterprise",
    "content_hash": "6e944f72aea1",
    "first_seen": "2026-11-20T22:08:46Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -30819,7 +32071,7 @@
    "canonical_url": "https://news.sap.com/2026/11/how-sap-concur-helps-san-francisco-49ers-take-game-global",
    "content_hash": "390fc22e0112",
    "first_seen": "2026-11-20T22:08:46Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -30912,7 +32164,7 @@
    "canonical_url": "https://news.sap.com/2026/11/takeda-turns-to-sap-erp-digital-transformation",
    "content_hash": "2d8d73479c8f",
    "first_seen": "2026-11-20T22:08:46Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -30954,7 +32206,7 @@
    "canonical_url": "https://news.sap.com/2026/11/why-enterprise-architecture-is-becoming-key-to-successful-ai",
    "content_hash": "30b94a11ba6a",
    "first_seen": "2026-11-20T22:08:46Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -33913,7 +35165,7 @@
    "canonical_url": "https://news.sap.com/2026/11/five-rules-creating-supply-chains-that-can-take-a-hit",
    "content_hash": "9cb8ec9797c0",
    "first_seen": "2026-11-19T22:34:06Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -36784,7 +38036,7 @@
    "canonical_url": "https://news.sap.com/2026/11/bestseller-turned-fragmented-workforce-data-into-trusted-people-intelligence",
    "content_hash": "b4f9c01fa4b7",
    "first_seen": "2026-11-18T22:29:05Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -37020,7 +38272,7 @@
    "canonical_url": "https://news.sap.com/2026/11/sap-recognized-gartner-peer-insights-talent-acquisition",
    "content_hash": "5b17a2e23e82",
    "first_seen": "2026-11-18T22:29:05Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -38864,7 +40116,7 @@
    "canonical_url": "https://news.sap.com/2026/11/sap-named-leader-idc-marketscape-supply-chain-assessments",
    "content_hash": "d2d9d351f41a",
    "first_seen": "2026-11-17T22:47:12Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -39040,7 +40292,7 @@
    "canonical_url": "https://news.sap.com/2026/11/gxp-compliance-life-sciences-sap-raising-standard",
    "content_hash": "f8d6788ab406",
    "first_seen": "2026-11-17T22:47:12Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -39364,7 +40616,7 @@
    "canonical_url": "https://news.sap.com/2026/11/thomas-saueressig-to-leave-sap-executive-board",
    "content_hash": "0b8c8b01aaec",
    "first_seen": "2026-11-17T22:47:12Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -41087,7 +42339,7 @@
    "canonical_url": "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf",
    "content_hash": "de7cf0b71c16",
    "first_seen": "2026-11-16T23:40:42Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -41585,7 +42837,7 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkpRTG5KUHZZYXRka0pWTEgxcWh1U1NJRWpzT0hYeTdOUVFwWFhNckVQWFJtSC10WXhyaTVCTndLN3ZPV0hqd2RnbExhdktJTG9KYjV2em1FakhMYU41V0VwYm9TSUROU0oybXBQVER0LUtCOWtzR0dpOGgzeVZpbEppTWpGb2FkYVBVMTJIX05jV0FidEQ2Wm1WX2ZFMndoX1NIekxTTEhSRXJaRkZrY2VzRGNjZEZyREhDV25YSkpDTUdiaXc?oc=5",
    "content_hash": "5c483ae93ed5",
    "first_seen": "2026-11-16T23:40:42Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [
     {
@@ -41910,7 +43162,7 @@
    "canonical_url": "https://news.sap.com/2026/11/order-management-built-straight-into-sap-dataxstream",
    "content_hash": "43bb1c817734",
    "first_seen": "2026-11-16T23:40:42Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -42745,7 +43997,7 @@
    "canonical_url": "https://news.sap.com/2026/11/india-promise-to-platform-global-growth",
    "content_hash": "e496eb41bb66",
    "first_seen": "2026-11-16T23:40:42Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -46638,7 +47890,7 @@
    "canonical_url": "https://news.sap.com/2026/11/sap-leader-idc-marketscapes-warehouse-management-manufacturing-retail",
    "content_hash": "d55a0da7cfd8",
    "first_seen": "2026-11-13T15:38:59Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -46682,7 +47934,7 @@
    "canonical_url": "https://news.sap.com/2026/11/successful-sap-transformation-business-processes",
    "content_hash": "0f16c37872a0",
    "first_seen": "2026-11-13T15:38:59Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -88944,7 +90196,7 @@
    "canonical_url": "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/regulamentacao-de-medidas-do-plano-brasil-soberano",
    "content_hash": "57133a528d2a",
    "first_seen": "2026-10-26T15:58:17Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -88988,7 +90240,7 @@
    "canonical_url": "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria/estudos",
    "content_hash": "85084cc0e60f",
    "first_seen": "2026-10-26T15:58:17Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -106500,7 +107752,7 @@
    "canonical_url": "https://www.gov.br/receitafederal/pt-br/assuntos/reforma-tributaria",
    "content_hash": "da0453416957",
    "first_seen": "2026-10-16T15:25:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [
     {
@@ -106550,7 +107802,7 @@
    "canonical_url": "https://www.gov.br/pt-br/servicos/aderir-ao-piloto-da-cbs",
    "content_hash": "2a694ae09d3e",
    "first_seen": "2026-10-16T15:25:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -106594,7 +107846,7 @@
    "canonical_url": "https://www.gov.br/pt-br/servicos/emitir-nota-fiscal-de-servico-eletronica",
    "content_hash": "644d34f3f191",
    "first_seen": "2026-10-16T15:25:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -106638,7 +107890,7 @@
    "canonical_url": "https://www.gov.br/pt-br/servicos/consultar-nota-fiscal-de-servico-eletronica",
    "content_hash": "e2db5348a7c2",
    "first_seen": "2026-10-16T15:25:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -106683,7 +107935,7 @@
    "canonical_url": "https://www.gov.br/pt-br/servicos/escolher-regime-de-apuracao-de-bens-e-servicos-ibs-e-da-contribuicao-sobre-bens-e-servicos-cbs",
    "content_hash": "519faabdb53e",
    "first_seen": "2026-10-16T15:25:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -106727,7 +107979,7 @@
    "canonical_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
    "content_hash": "7d77293a5ccf",
    "first_seen": "2026-10-16T15:25:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -106771,7 +108023,7 @@
    "canonical_url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/piloto-da-reforma-tributaria-do-consumo",
    "content_hash": "54e8ee48444e",
    "first_seen": "2026-10-16T15:25:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -106815,7 +108067,7 @@
    "canonical_url": "https://www.gov.br/nfse/pt-br",
    "content_hash": "4034911c0ba4",
    "first_seen": "2026-10-16T15:25:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -106859,7 +108111,7 @@
    "canonical_url": "http://www.nfe.fazenda.gov.br/",
    "content_hash": "c82977963e6f",
    "first_seen": "2026-10-16T15:25:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
@@ -106905,7 +108157,7 @@
    "canonical_url": "https://www.gov.br/receitafederal/nfeouro",
    "content_hash": "b33020b9bed5",
    "first_seen": "2026-10-16T15:25:01Z",
-   "last_seen": "2026-12-05T22:09:14Z",
+   "last_seen": "2026-12-06T22:14:39Z",
    "updated_at": null,
    "also_in": [],
    "history": []
